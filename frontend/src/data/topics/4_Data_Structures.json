@@ -1,0 +1,383 @@
+{
+"topic": "Data Structures",
+"questions": [
+{
+"id": "Q1",
+"question": "Which list method is used to remove all items from a list, resulting in an empty list?",
+"options": {
+"A": "remove()",
+"B": "pop()",
+"C": "clear()",
+"D": "discard()"
+},
+"correct_option": "C",
+"subtopic": "More on Lists",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q2",
+"question": "What is the result of applying 'a.extend([4, 5])' to the list 'a = [1, 2, 3]'?",
+"options": {
+"A": "[1, 2, 3, [4, 5]]",
+"B": "[1, 2, 3, 4, 5]",
+"C": "[4, 5, 1, 2, 3]",
+"D": "[[4, 5], 1, 2, 3]"
+},
+"correct_option": "B",
+"subtopic": "More on Lists",
+"complexity": 2,
+"fallback_question_id": "Q1"
+},
+{
+"id": "Q3",
+"question": "In Python, which pair of list methods is traditionally used to implement a stack (LIFO behavior)?",
+"options": {
+"A": "insert() and pop()",
+"B": "append() and pop()",
+"C": "push() and pop()",
+"D": "append() and remove()"
+},
+"correct_option": "B",
+"subtopic": "Using Lists as Stacks",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q4",
+"question": "Why are standard Python lists inefficient for implementing queues (FIFO behavior)?",
+"options": {
+"A": "Appending to the end is slow.",
+"B": "Accessing items by index takes O(n) time.",
+"C": "Removing an item from the beginning requires shifting all other items.",
+"D": "Lists cannot hold heterogeneous data."
+},
+"correct_option": "C",
+"subtopic": "Using Lists as Queues",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q5",
+"question": "Which specialized object from the collections module is designed for fast appends and pops from both ends?",
+"options": {
+"A": "queue.Queue",
+"B": "collections.deque",
+"C": "collections.stack",
+"D": "collections.list"
+},
+"correct_option": "B",
+"subtopic": "Using Lists as Queues",
+"complexity": 2,
+"fallback_question_id": "Q5A"
+},
+{
+  "id": "Q5A",
+  "question": "Which data structure from the collections module is optimized for fast appends and pops from both ends?",
+  "options": {
+    "A": "list",
+    "B": "set",
+    "C": "deque",
+    "D": "tuple"
+  },
+  "correct_option": "C",
+  "subtopic": "Using Lists as Queues",
+  "complexity": 1,
+  "fallback_question_id": null
+},
+{
+"id": "Q6",
+"question": "What is the standard syntax for a simple list comprehension that squares each number in a range from 0 to 9?",
+"options": {
+"A": "[x^2 for x in range(10)]",
+"B": "[x**2 for x in 10]",
+"C": "[x**2 for x in range(10)]",
+"D": "list(x**2 for x in range(10))"
+},
+"correct_option": "C",
+"subtopic": "List Comprehensions",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q7",
+"question": "What is the output of '[(x, y) for x in [1,2] for y in [1,2] if x != y]'?",
+"options": {
+"A": "[(1, 1), (2, 2)]",
+"B": "[(1, 2), (2, 1)]",
+"C": "[(1, 1), (1, 2), (2, 1), (2, 2)]",
+"D": "[1, 2, 2, 1]"
+},
+"correct_option": "B",
+"subtopic": "List Comprehensions",
+"complexity": 2,
+"fallback_question_id": "Q6"
+},
+{
+"id": "Q8",
+"question": "Which of the following describes a nested list comprehension used to transpose a matrix?",
+"options": {
+"A": "[[row[i] for row in matrix] for i in range(4)]",
+"B": "[row[i] for row in matrix for i in range(4)]",
+"C": "[[matrix[i][row] for row in range(4)] for i in matrix]",
+"D": "[[i for i in row] for row in matrix]"
+},
+"correct_option": "A",
+"subtopic": "Nested List Comprehensions",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q9",
+"question": "In the expression '[[row[i] for row in matrix] for i in range(3)]', which part is evaluated first in each step of the outer loop?",
+"options": {
+"A": "The outer range(3) is fully exhausted first.",
+"B": "The inner list comprehension is evaluated for each 'i'.",
+"C": "The matrix variable is deleted.",
+"D": "The row variable is globally defined."
+},
+"correct_option": "B",
+"subtopic": "Nested List Comprehensions",
+"complexity": 2,
+"fallback_question_id": "Q8"
+},
+{
+"id": "Q10",
+"question": "How can you remove an item from a list at a specific index without using a list method?",
+"options": {
+"A": "list.remove(index)",
+"B": "del list[index]",
+"C": "list[index] = None",
+"D": "drop list[index]"
+},
+"correct_option": "B",
+"subtopic": "The del statement",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q11",
+"question": "What is the effect of 'del a[:]' when 'a' is a list?",
+"options": {
+"A": "It deletes the variable 'a' from the namespace.",
+"B": "It removes all items from the list 'a', equivalent to 'a.clear()'.",
+"C": "It removes only the first item of the list.",
+"D": "It results in a SyntaxError."
+},
+"correct_option": "B",
+"subtopic": "The del statement",
+"complexity": 2,
+"fallback_question_id": "Q10"
+},
+{
+"id": "Q12",
+"question": "How do you define a tuple containing exactly one element, the integer 1?",
+"options": {
+"A": "(1)",
+"B": "tuple(1)",
+"C": "1,",
+"D": "[1]"
+},
+"correct_option": "C",
+"subtopic": "Tuples and Sequences",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q13",
+"question": "If t = 12345, 54321, \"hello!\", what is the process of x, y, z = t called?",
+"options": {
+"A": "Sequence Packing",
+"B": "Sequence Unpacking",
+"C": "Tuple Formatting",
+"D": "List Conversion"
+},
+"correct_option": "B",
+"subtopic": "Tuples and Sequences",
+"complexity": 2,
+"fallback_question_id": "Q12"
+},
+{
+"id": "Q14",
+"question": "Which of the following produces an empty set?",
+"options": {
+"A": "{}",
+"B": "set([])",
+"C": "set()",
+"D": "Both B and C"
+},
+"correct_option": "D",
+"subtopic": "Sets",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q15",
+"question": "Given two sets 'a' and 'b', which operation returns items in 'a' or 'b' but not both?",
+"options": {
+"A": "a - b",
+"B": "a | b",
+"C": "a & b",
+"D": "a ^ b"
+},
+"correct_option": "D",
+"subtopic": "Sets",
+"complexity": 2,
+"fallback_question_id": "Q14"
+},
+{
+"id": "Q16",
+"question": "Which method is used to loop through a dictionary and retrieve both keys and their corresponding values simultaneously?",
+"options": {
+"A": "keys()",
+"B": "values()",
+"C": "items()",
+"D": "enumerate()"
+},
+"correct_option": "C",
+"subtopic": "Dictionaries",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q17",
+"question": "What is the result of 'dict([('sape', 4139), ('guido', 4127), ('jack', 4098)])'?",
+"options": {
+"A": "{'sape', 4139, 'guido', 4127, 'jack', 4098}",
+"B": "[{'sape': 4139}, {'guido': 4127}, {'jack': 4098}]",
+"C": "{'sape': 4139, 'guido': 4127, 'jack': 4098}",
+"D": "A TypeError is raised."
+},
+"correct_option": "C",
+"subtopic": "Dictionaries",
+"complexity": 2,
+"fallback_question_id": "Q16"
+},
+{
+"id": "Q18",
+"question": "Which function allows you to loop over two or more sequences at the same time?",
+"options": {
+"A": "enumerate()",
+"B": "zip()",
+"C": "combine()",
+"D": "concat()"
+},
+"correct_option": "B",
+"subtopic": "Looping Techniques",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q19",
+"question": "If you need to loop over a sequence in reverse order, which function should be used to leave the original sequence unchanged?",
+"options": {
+"A": "reverse()",
+"B": "reversed()",
+"C": "sort(reverse=True)",
+"D": "flipped()"
+},
+"correct_option": "B",
+"subtopic": "Looping Techniques",
+"complexity": 2,
+"fallback_question_id": "Q19A"
+},
+{
+  "id": "Q19A",
+  "question": "Which built-in function returns a reverse iterator over a sequence without modifying it?",
+  "options": {
+    "A": "reverse()",
+    "B": "reversed()",
+    "C": "sort()",
+    "D": "flip()"
+  },
+  "correct_option": "B",
+  "subtopic": "Looping Techniques",
+  "complexity": 1,
+  "fallback_question_id": null
+},
+{
+"id": "Q20",
+"question": "In Python conditions, what is the order of priority (precedence) for Boolean operators from highest to lowest?",
+"options": {
+"A": "and, or, not",
+"B": "not, and, or",
+"C": "or, and, not",
+"D": "not, or, and"
+},
+"correct_option": "B",
+"subtopic": "More on Conditions",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q21",
+"question": "What is the behavior of 'A and B and C' if 'A' is evaluated as false?",
+"options": {
+"A": "B and C are still evaluated to check for errors.",
+"B": "The evaluation stops immediately (short-circuiting), and 'A' is returned.",
+"C": "A RuntimeError is raised.",
+"D": "The result is always False, regardless of A's value."
+},
+"correct_option": "B",
+"subtopic": "More on Conditions",
+"complexity": 2,
+"fallback_question_id": "Q20"
+},
+{
+"id": "Q22",
+"question": "How are sequences compared in Python (e.g., (1, 2, 3) < (1, 2, 4))?",
+"options": {
+"A": "By the sum of their elements.",
+"B": "By their length only.",
+"C": "Lexicographically, using the comparison of corresponding elements.",
+"D": "Only the first element is compared."
+},
+"correct_option": "C",
+"subtopic": "Comparing Sequences and Other Types",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q23",
+"question": "What is the result of the comparison '[1, 2] < [1, 2, -1]'?",
+"options": {
+"A": "True",
+"B": "False",
+"C": "TypeError",
+"D": "None"
+},
+"correct_option": "A",
+"subtopic": "Comparing Sequences and Other Types",
+"complexity": 2,
+"fallback_question_id": "Q22"
+},
+{
+"id": "Q24",
+"question": "What happens when you execute 'a.sort()' on a list 'a'?",
+"options": {
+"A": "It returns a new sorted list and leaves 'a' unchanged.",
+"B": "It sorts 'a' in place and returns the sorted list.",
+"C": "It sorts 'a' in place and returns None.",
+"D": "It sorts 'a' in place and returns the number of swaps made."
+},
+"correct_option": "C",
+"subtopic": "More on Lists",
+"complexity": 3,
+"fallback_question_id": "Q1"
+},
+{
+"id": "Q25",
+"question": "Can a tuple contain a mutable object, such as a list, and can that mutable object be modified?",
+"options": {
+"A": "No, tuples are strictly immutable and cannot contain lists.",
+"B": "Yes, and the list inside can be modified.",
+"C": "Yes, but any attempt to modify the list raises a TypeError.",
+"D": "Yes, but only if the tuple is defined within a function."
+},
+"correct_option": "B",
+"subtopic": "Tuples and Sequences",
+"complexity": 3,
+"fallback_question_id": "Q12"
+}
+]
+}

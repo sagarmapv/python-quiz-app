@@ -1,0 +1,313 @@
+{
+"topic": "Modules",
+"questions": [
+{
+"id": "Q1",
+"question": "What happens when a module is imported multiple times in the same session?",
+"options": {
+"A": "The module is executed every time it is imported.",
+"B": "The module is executed only the first time it is imported.",
+"C": "Python raises an ImportWarning.",
+"D": "The module is executed only if the source code has changed."
+},
+"correct_option": "B",
+"subtopic": "More on Modules",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q2",
+"question": "Inside a module, how can you access the name of the module as a string?",
+"options": {
+"A": "sys.module_name",
+"B": "__file__",
+"C": "__name__",
+"D": "self.__name__"
+},
+"correct_option": "C",
+"subtopic": "More on Modules",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q3",
+"question": "If you modify a module's source code and want to see the changes in an active interactive session without restarting, what should you do?",
+"options": {
+"A": "Re-run the 'import' statement.",
+"B": "Use importlib.reload().",
+"C": "Delete the module from sys.path.",
+"D": "Use the 'from module import *' syntax again."
+},
+"correct_option": "B",
+"subtopic": "More on Modules",
+"complexity": 2,
+"fallback_question_id": "Q1"
+},
+{
+"id": "Q4",
+"question": "When a Python file is run directly as a script (e.g., python fibo.py), what is the value of __name__?",
+"options": {
+"A": "\"fibo\"",
+"B": "\"module\"",
+"C": "\"__main__\"",
+"D": "\"script\""
+},
+"correct_option": "C",
+"subtopic": "Executing modules as scripts",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q5",
+"question": "What is the primary purpose of adding 'if __name__ == \"__main__\":' to a module?",
+"options": {
+"A": "To allow the module to be imported by other modules.",
+"B": "To make the module run faster when imported.",
+"C": "To execute code only when the file is run as a script, not when imported.",
+"D": "To define the module as a package."
+},
+"correct_option": "C",
+"subtopic": "Executing modules as scripts",
+"complexity": 2,
+"fallback_question_id": "Q4"
+},
+{
+"id": "Q6",
+"question": "Which variable in the 'sys' module defines the search path for modules?",
+"options": {
+"A": "sys.modules",
+"B": "sys.path",
+"C": "sys.env",
+"D": "sys.search_path"
+},
+"correct_option": "B",
+"subtopic": "The Module Search Path",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q7",
+"question": "Where does the directory containing the input script rank in the search priority of sys.path?",
+"options": {
+"A": "After the standard library directories.",
+"B": "At the very end of the list.",
+"C": "At the very beginning of the list.",
+"D": "It is not included in sys.path automatically."
+},
+"correct_option": "C",
+"subtopic": "The Module Search Path",
+"complexity": 2,
+"fallback_question_id": "Q6"
+},
+{
+"id": "Q8",
+"question": "What is the effect of having a script named 'math.py' in the current directory when trying to import the standard library 'math' module?",
+"options": {
+"A": "Python imports the standard library 'math' and ignores the local file.",
+"B": "Python imports the local 'math.py' instead of the standard library module.",
+"C": "Python raises an ImportError due to name collision.",
+"D": "Python imports both and merges their namespaces."
+},
+"correct_option": "B",
+"subtopic": "The Module Search Path",
+"complexity": 3,
+"fallback_question_id": "Q6"
+},
+{
+"id": "Q9",
+"question": "In which directory does Python store compiled (.pyc) files to speed up module loading?",
+"options": {
+"A": "The root directory of the project.",
+"B": "/bin/pycache",
+"C": "__pycache__",
+"D": ".python_compiled"
+},
+"correct_option": "C",
+"subtopic": "Compiled Python files",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q10",
+"question": "Which of the following is true regarding compiled .pyc files?",
+"options": {
+"A": "They make the program run faster once loaded.",
+"B": "They make the module load faster but do not affect execution speed.",
+"C": "They are required for the program to run.",
+"D": "They contain the encrypted source code for security."
+},
+"correct_option": "B",
+"subtopic": "Compiled Python files",
+"complexity": 2,
+"fallback_question_id": "Q9"
+},
+{
+"id": "Q11",
+"question": "Which built-in module contains the parameters 'ps1' and 'ps2' used for interactive prompts?",
+"options": {
+"A": "os",
+"B": "interpreter",
+"C": "sys",
+"D": "builtins"
+},
+"correct_option": "C",
+"subtopic": "Standard Modules",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q12",
+"question": "What is the result of modifying sys.path at runtime?",
+"options": {
+"A": "It has no effect once the interpreter has started.",
+"B": "It immediately updates the locations where Python looks for modules.",
+"C": "It requires a call to sys.refresh() to take effect.",
+"D": "It only affects the current module's imports, imports in submodules do see modified sys.path."
+},
+"correct_option": "B",
+"subtopic": "Standard Modules",
+"complexity": 2,
+"fallback_question_id": "Q11"
+},
+{
+"id": "Q13",
+"question": "What does the built-in function dir() return when called without any arguments?",
+"options": {
+"A": "A list of all modules in the standard library.",
+"B": "A list of names currently defined in the local scope.",
+"C": "A list of all built-in functions.",
+"D": "A dictionary of the global namespace."
+},
+"correct_option": "B",
+"subtopic": "The dir() Function",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q14",
+"question": "Does dir() list the names of built-in functions and variables by default?",
+"options": {
+"A": "Yes, they are always at the top of the list.",
+"B": "No, they are defined in the 'builtins' module and must be checked there.",
+"C": "Yes, but only if you import the 'builtins' module first.",
+"D": "No, dir() only lists functions, not variables."
+},
+"correct_option": "A",
+"subtopic": "The dir() Function",
+"complexity": 2,
+"fallback_question_id": "Q13"
+},
+{
+"id": "Q15",
+"question": "Which file is required to make Python treat a directory as a package?",
+"options": {
+"A": "package.py",
+"B": "main.py",
+"C": "__init__.py",
+"D": "__pkg__.py"
+},
+"correct_option": "C",
+"subtopic": "Packages",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q16",
+"question": "Given a package 'sound' with a subpackage 'effects' containing 'echo.py', what is the correct absolute import for the 'echofilter' function?",
+"options": {
+"A": "import sound.effects.echo.echofilter",
+"B": "from sound.effects.echo import echofilter",
+"C": "import echofilter from sound.effects.echo",
+"D": "from sound.effects import echo.echofilter"
+},
+"correct_option": "B",
+"subtopic": "Packages",
+"complexity": 2,
+"fallback_question_id": "Q15"
+},
+{
+"id": "Q17",
+"question": "Which variable in a package's __init__.py file defines the list of submodules to be imported when 'from package import *' is used?",
+"options": {
+"A": "__import__",
+"B": "__all__",
+"C": "__submodules__",
+"D": "__list__"
+},
+"correct_option": "B",
+"subtopic": "Importing * From a Package",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q18",
+"question": "What happens if 'from package import *' is used and the __all__ list is NOT defined in __init__.py?",
+"options": {
+"A": "Python imports every submodule found in the directory.",
+"B": "Python raises an AttributeError.",
+"C": "Python only ensures the package is imported (running __init__.py) and imports names defined in it.",
+"D": "Python imports only submodules that do not start with an underscore."
+},
+"correct_option": "C",
+"subtopic": "Importing * From a Package",
+"complexity": 2,
+"fallback_question_id": "Q17"
+},
+{
+"id": "Q19",
+"question": "In a relative import, what does a single dot (.) represent?",
+"options": {
+"A": "The parent package.",
+"B": "The current package.",
+"C": "The root directory.",
+"D": "The standard library."
+},
+"correct_option": "B",
+"subtopic": "Intra-package References",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q20",
+"question": "How would a module 'surround' in the subpackage 'sound.filters' perform a relative import of the 'echo' module located in 'sound.effects'?",
+"options": {
+"A": "from .effects import echo",
+"B": "from ..effects import echo",
+"C": "import ..effects.echo",
+"D": "from ...effects import echo"
+},
+"correct_option": "B",
+"subtopic": "Intra-package References",
+"complexity": 2,
+"fallback_question_id": "Q19"
+},
+{
+"id": "Q21",
+"question": "Which special attribute can be used to extend the search path of a package to include multiple directories?",
+"options": {
+"A": "__path__",
+"B": "__dir__",
+"C": "__search__",
+"D": "__ext__"
+},
+"correct_option": "A",
+"subtopic": "Packages in Multiple Directories",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q22",
+"question": "What type of object is the __path__ attribute of a package?",
+"options": {
+"A": "A single string containing the path.",
+"B": "A dictionary of sub-packages.",
+"C": "A list of strings containing directory paths.",
+"D": "A generator object."
+},
+"correct_option": "C",
+"subtopic": "Packages in Multiple Directories",
+"complexity": 2,
+"fallback_question_id": "Q21"
+}
+]
+}

@@ -1,0 +1,197 @@
+{
+"topics": [
+{
+"topic_name": "Using the Python Interpreter",
+"subtopics": [
+"Invoking the Interpreter",
+"Argument Passing",
+"Interactive Mode",
+"The Interpreter and Its Environment",
+"Source Code Encoding"
+]
+},
+{
+"topic_name": "An Informal Introduction to Python",
+"subtopics": [
+"Using Python as a Calculator",
+"Numbers",
+"Text",
+"Lists",
+"First Steps Towards Programming"
+]
+},
+{
+"topic_name": "More Control Flow Tools",
+"subtopics": [
+"if Statements",
+"for Statements",
+"The range() Function",
+"break and continue Statements, and else Clauses on Loops",
+"pass Statements",
+"match Statements",
+"Defining Functions",
+"More on Defining Functions",
+"Default Argument Values",
+"Keyword Arguments",
+"Special parameters",
+"Positional-or-Keyword Arguments",
+"Positional-Only Parameters",
+"Keyword-Only Arguments",
+"Function Examples",
+"Recap",
+"Arbitrary Argument Lists",
+"Unpacking Argument Lists",
+"Lambda Expressions",
+"Documentation Strings",
+"Function Annotations",
+"Intermezzo: Coding Style"
+]
+},
+{
+"topic_name": "Data Structures",
+"subtopics": [
+"More on Lists",
+"Using Lists as Stacks",
+"Using Lists as Queues",
+"List Comprehensions",
+"Nested List Comprehensions",
+"The del statement",
+"Tuples and Sequences",
+"Sets",
+"Dictionaries",
+"Looping Techniques",
+"More on Conditions",
+"Comparing Sequences and Other Types"
+]
+},
+{
+"topic_name": "Modules",
+"subtopics": [
+"More on Modules",
+"Executing modules as scripts",
+"The Module Search Path",
+"Compiled Python files",
+"Standard Modules",
+"The dir() Function",
+"Packages",
+"Importing * From a Package",
+"Intra-package References",
+"Packages in Multiple Directories"
+]
+},
+{
+"topic_name": "Input and Output",
+"subtopics": [
+"Fancier Output Formatting",
+"Formatted String Literals",
+"The String format() Method",
+"Manual String Formatting",
+"Old string formatting",
+"Reading and Writing Files",
+"Methods of File Objects",
+"Saving structured data with json"
+]
+},
+{
+"topic_name": "Errors and Exceptions",
+"subtopics": [
+"Syntax Errors",
+"Exceptions",
+"Handling Exceptions",
+"Raising Exceptions",
+"Exception Chaining",
+"User-defined Exceptions",
+"Defining Clean-up Actions",
+"Predefined Clean-up Actions",
+"Raising and Handling Multiple Unrelated Exceptions",
+"Enriching Exceptions with Notes"
+]
+},
+{
+"topic_name": "Classes",
+"subtopics": [
+"A Word About Names and Objects",
+"Python Scopes and Namespaces",
+"Scopes and Namespaces Example",
+"A First Look at Classes",
+"Class Definition Syntax",
+"Class Objects",
+"Instance Objects",
+"Method Objects",
+"Class and Instance Variables",
+"Random Remarks",
+"Inheritance",
+"Multiple Inheritance",
+"Private Variables",
+"Odds and Ends",
+"Iterators",
+"Generators",
+"Generator Expressions"
+]
+},
+{
+"topic_name": "Brief Tour of the Standard Library",
+"subtopics": [
+"Operating System Interface",
+"File Wildcards",
+"Command Line Arguments",
+"Error Output Redirection and Program Termination",
+"String Pattern Matching",
+"Mathematics",
+"Internet Access",
+"Dates and Times",
+"Data Compression",
+"Performance Measurement",
+"Quality Control",
+"Batteries Included"
+]
+},
+{
+"topic_name": "Brief Tour of the Standard Library — Part II",
+"subtopics": [
+"Output Formatting",
+"Templating",
+"Working with Binary Data Record Layouts",
+"Multi-threading",
+"Logging",
+"Weak References",
+"Tools for Working with Lists",
+"Decimal Floating-Point Arithmetic"
+]
+},
+{
+"topic_name": "Virtual Environments and Packages",
+"subtopics": [
+"Introduction",
+"Creating Virtual Environments",
+"Managing Packages with pip"
+]
+},
+{
+"topic_name": "Interactive Input Editing and History Substitution",
+"subtopics": [
+"Tab Completion and History Editing",
+"Alternatives to the Interactive Interpreter"
+]
+},
+{
+"topic_name": "Floating Point Arithmetic: Issues and Limitations",
+"subtopics": [
+"Representation Error"
+]
+},
+{
+  "topic_name": "Numerical Precision and Stability",
+  "subtopics": [
+    "Comparing Floating-Point Numbers",
+    "Using math.isclose()",
+    "Absolute vs Relative Tolerance",
+    "When to Use Decimal",
+    "When to Use Fractions",
+    "Accumulation Errors in Loops",
+    "Summation Strategies",
+    "Avoiding Equality Checks on Floats"
+  ]
+}
+]
+}

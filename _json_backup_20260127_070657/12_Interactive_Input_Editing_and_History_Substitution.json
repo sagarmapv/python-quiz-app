@@ -1,0 +1,201 @@
+{
+"topic": "Interactive Input Editing and History Substitution",
+"questions": [
+{
+"id": "Q1",
+"question": "Which library is most commonly used by the Python interpreter on many Unix-like systems to provide interactive editing and history substitution?",
+"options": {
+"A": "ncurses",
+"B": "GNU Readline",
+"C": "LibreSSL",
+"D": "POSIX"
+},
+"correct_option": "B",
+"subtopic": "Tab Completion and History Editing",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q2",
+"question": "If the interactive interpreter supports history editing, which key is typically used to cycle backward through previously entered commands?",
+"options": {
+"A": "Down-arrow",
+"B": "Tab",
+"C": "Up-arrow",
+"D": "Page Down"
+},
+"correct_option": "C",
+"subtopic": "Tab Completion and History Editing",
+"complexity": 2,
+"fallback_question_id": "Q1"
+},
+{
+"id": "Q3",
+"question": "Which environment variable can be set to the path of a Python file to be executed before the interactive interpreter starts?",
+"options": {
+"A": "PYTHONPATH",
+"B": "PYTHONSTARTUP",
+"C": "PYTHONHOME",
+"D": "PYTHONDONTWRITEBYTECODE"
+},
+"correct_option": "B",
+"subtopic": "Tab Completion and History Editing",
+"complexity": 3,
+"fallback_question_id": "Q1"
+},
+{
+"id": "Q4",
+"question": "Which key is the default trigger for initiating completion of variable and module names in the interactive shell?",
+"options": {
+"A": "Space",
+"B": "Enter",
+"C": "Tab",
+"D": "Escape"
+},
+"correct_option": "C",
+"subtopic": "Tab Completion and History Editing",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q4A",
+"question": "Which module enables tab completion of Python variable and attribute names in the interactive interpreter?",
+"options": {
+	"A": "readline",
+    "B": "rlcompleter",
+    "C": "inspect",
+    "D": "pydoc"
+},
+"correct_option": "B",
+"subtopic": "Tab Completion and History Editing",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q5",
+"question": "When tab completion is enabled, what does the interpreter do if you press the completion key after typing a partial attribute name following a period (e.g., 'os.')?",
+"options": {
+"A": "It executes the first matching function.",
+"B": "It searches the current directory for files.",
+"C": "It suggests available attributes and methods of that object.",
+"D": "It deletes the period and partial name."
+},
+"correct_option": "C",
+"subtopic": "Tab Completion and History Editing",
+"complexity": 2,
+"fallback_question_id": "Q4"
+},
+{
+"id": "Q6",
+"question": "To enable completion of Python's variable and attribute names automatically on startup, which module's 'readline' bindings are typically configured in the startup file?",
+"options": {
+"A": "rlcompleter",
+"B": "inspect",
+"C": "pydoc",
+"D": "sys"
+},
+"correct_option": "A",
+"subtopic": "Tab Completion and History Editing",
+"complexity": 3,
+"fallback_question_id": "Q4A"
+},
+{
+"id": "Q7",
+"question": "Which of these is a standard, built-in integrated development and learning environment that comes with many Python distributions?",
+"options": {
+"A": "PyCharm",
+"B": "IDLE",
+"C": "VS Code",
+"D": "Sublime Text"
+},
+"correct_option": "B",
+"subtopic": "Alternatives to the Interactive Interpreter",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q8",
+"question": "What is a major functional difference between IDLE and the standard terminal-based interactive interpreter?",
+"options": {
+"A": "IDLE does not support variables.",
+"B": "IDLE provides a GUI with menu options and integrated text editing.",
+"C": "The standard interpreter is only available on Linux.",
+"D": "IDLE cannot run '.py' files."
+},
+"correct_option": "B",
+"subtopic": "Alternatives to the Interactive Interpreter",
+"complexity": 2,
+"fallback_question_id": "Q7"
+},
+{
+"id": "Q9",
+"question": "Which third-party interactive shell is widely known for adding 'magic' commands (starting with %) and better support for data visualization?",
+"options": {
+"A": "CPython",
+"B": "IPython",
+"C": "PyPy",
+"D": "Jython"
+},
+"correct_option": "B",
+"subtopic": "Alternatives to the Interactive Interpreter",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q10",
+"question": "When using an alternative like IPython, how does the user typically execute a system shell command (like 'ls' or 'dir') without leaving the Python session?",
+"options": {
+"A": "By prefixing the command with an exclamation mark (!).",
+"B": "By typing 'os.system()' for every command.",
+"C": "By using the 'shell' keyword.",
+"D": "By pressing Ctrl+Z."
+},
+"correct_option": "A",
+"subtopic": "Alternatives to the Interactive Interpreter",
+"complexity": 2,
+"fallback_question_id": "Q9"
+},
+{
+"id": "Q11",
+"question": "Which alternative environment uses 'notebooks' to combine executable code, rich text, and charts in a single web-based document?",
+"options": {
+"A": "bpython",
+"B": "ptpython",
+"C": "Jupyter",
+"D": "Spyder"
+},
+"correct_option": "C",
+"subtopic": "Alternatives to the Interactive Interpreter",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q12",
+"question": "Compared to the basic interactive interpreter, what is a common reason to use an alternative like 'bpython' or 'ptpython'?",
+"options": {
+"A": "They remove the need for indentation.",
+"B": "They provide inline syntax highlighting and 'as-you-type' auto-suggestion lists.",
+"C": "They are the only way to use decorators.",
+"D": "They run code twice as fast as the standard interpreter."
+},
+"correct_option": "B",
+"subtopic": "Alternatives to the Interactive Interpreter",
+"complexity": 2,
+"fallback_question_id": "Q11"
+},
+{
+"id": "Q13",
+"question": "In the standard interactive interpreter, where is the command history usually saved between sessions on a modern Linux system if configured?",
+"options": {
+"A": "/tmp/python.log",
+"B": "~/.python_history",
+"C": "/var/log/history",
+"D": "It is never saved between sessions by default."
+},
+"correct_option": "B",
+"subtopic": "Tab Completion and History Editing",
+"complexity": 3,
+"fallback_question_id": "Q1"
+}
+]
+}

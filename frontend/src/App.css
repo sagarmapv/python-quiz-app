@@ -1,0 +1,277 @@
+.app {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.topic {
+  text-align: center;
+  color: #333;
+  margin-bottom: 10px;
+  font-size: 2em;
+}
+
+.subtopic {
+  text-align: center;
+  color: #666;
+  margin-bottom: 30px;
+  font-size: 1em;
+}
+
+.question-container {
+  background-color: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.question-id {
+  color: #666;
+  margin-bottom: 15px;
+  font-size: 1.2em;
+}
+
+.question-text {
+  font-size: 1.1em;
+  margin-bottom: 25px;
+  line-height: 1.6;
+  color: #333;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.option-label {
+  display: flex;
+  align-items: flex-start;
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+.option-label:hover {
+  background-color: #f9f9f9;
+  border-color: #999;
+}
+
+.option-label input[type="radio"] {
+  margin-right: 10px;
+  margin-top: 3px;
+  cursor: pointer;
+}
+
+.option-label input[type="radio"]:checked + .option-letter {
+  font-weight: bold;
+  color: #0066cc;
+}
+
+.option-letter {
+  font-weight: bold;
+  margin-right: 8px;
+  min-width: 25px;
+}
+
+.option-text {
+  flex: 1;
+}
+
+.last-result {
+  margin-top: 12px;
+  font-size: 0.9em;
+  color: #666;
+}
+
+/* Topic Completion screen */
+.topic-completion-screen {
+  text-align: center;
+}
+
+.topic-completion-title {
+  font-size: 1.8em;
+  color: #2e7d32;
+  margin-bottom: 10px;
+}
+
+.topic-completion-topic {
+  font-size: 1.5em;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.topic-completion-progress {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.topic-completion-stats {
+  margin-bottom: 30px;
+  padding: 20px;
+  background: #f5f5f5;
+  border-radius: 8px;
+  display: inline-block;
+}
+
+.topic-completion-stats p {
+  margin: 8px 0;
+}
+
+.topic-completion-buttons {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn-primary {
+  padding: 12px 24px;
+  background: #1976d2;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1em;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background: #1565c0;
+}
+
+.btn-secondary {
+  padding: 12px 24px;
+  background: #757575;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1em;
+  cursor: pointer;
+}
+
+.btn-secondary:hover {
+  background: #616161;
+}
+
+/* Final Quiz Summary */
+.summary-screen {
+  max-width: 800px;
+}
+
+.summary-title {
+  font-size: 1.8em;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.summary-student {
+  text-align: center;
+  color: #666;
+  margin-bottom: 24px;
+}
+
+.summary-overall,
+.summary-topics,
+.summary-points-to-remember {
+  margin-bottom: 24px;
+}
+
+.summary-overall h2,
+.summary-topics h2,
+.summary-points-to-remember h2 {
+  font-size: 1.2em;
+  margin-bottom: 12px;
+}
+
+.summary-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.summary-table th,
+.summary-table td {
+  padding: 10px 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.summary-table th {
+  background: #f5f5f5;
+  font-weight: 600;
+}
+
+.topic-completion-points,
+.summary-points-to-remember {
+  margin-bottom: 24px;
+}
+
+.topic-completion-points h3,
+.summary-points-to-remember h2 {
+  margin-bottom: 12px;
+}
+
+.points-topic-block {
+  margin-bottom: 16px;
+}
+
+.points-topic-block ul {
+  margin: 8px 0 0 1.2em;
+  padding: 0;
+}
+
+.points-empty {
+  margin: 8px 0 0;
+  color: #2e7d32;
+  font-style: italic;
+}
+
+/* Practice (micro-reinforcement) */
+.practice-screen {
+  max-width: 800px;
+  text-align: center;
+}
+
+.practice-title {
+  font-size: 1.6em;
+  margin-bottom: 16px;
+}
+
+.practice-progress {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.practice-card {
+  margin: 0 auto;
+  padding: 24px;
+  max-width: 600px;
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.practice-question {
+  font-size: 1.1em;
+  margin-bottom: 20px;
+}
+
+.practice-answer {
+  margin-top: 12px;
+  font-size: 1em;
+}
+
+.practice-buttons {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.practice-trigger {
+  margin-top: 12px;
+}
+
+.practice-message {
+  margin-bottom: 20px;
+}

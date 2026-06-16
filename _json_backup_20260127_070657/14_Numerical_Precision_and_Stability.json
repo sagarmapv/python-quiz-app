@@ -1,0 +1,243 @@
+{
+"topic": "Numerical Precision and Stability",
+"questions": [
+{
+"id": "Q1",
+"question": "Which of the following is the primary reason why testing floating-point numbers for exact equality with '==' is considered unsafe?",
+"options": {
+"A": "Floating-point numbers are stored as strings internally.",
+"B": "Binary representation cannot exactly represent most decimal fractions.",
+"C": "Python's interpreter randomly rounds values for performance.",
+"D": "The '==' operator is only defined for integers."
+},
+"correct_option": "B",
+"subtopic": "Avoiding Equality Checks on Floats",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q2",
+"question": "What is the result of the expression '0.1 + 0.2 == 0.3' in standard Python?",
+"options": {
+"A": "True",
+"B": "False",
+"C": "None",
+"D": "An OverflowError is raised."
+},
+"correct_option": "B",
+"subtopic": "Avoiding Equality Checks on Floats",
+"complexity": 2,
+"fallback_question_id": "Q1"
+},
+{
+"id": "Q3",
+"question": "Which standard library function is recommended for checking if two floating-point numbers are 'close enough' to be considered equal?",
+"options": {
+"A": "math.equal()",
+"B": "math.isclose()",
+"C": "float.approx()",
+"D": "sys.isclose()"
+},
+"correct_option": "B",
+"subtopic": "Using math.isclose()",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q4",
+"question": "By default, what is the relative tolerance (rel_tol) used by 'math.isclose()'?",
+"options": {
+"A": "1e-05",
+"B": "1e-09",
+"C": "1e-15",
+"D": "0.0"
+},
+"correct_option": "B",
+"subtopic": "Using math.isclose()",
+"complexity": 2,
+"fallback_question_id": "Q3"
+},
+{
+"id": "Q5",
+"question": "In the context of 'math.isclose()', what does 'abs_tol' (absolute tolerance) define?",
+"options": {
+"A": "The maximum percentage difference allowed.",
+"B": "The minimum allowed difference regardless of the size of the numbers.",
+"C": "The number of decimal places to round before comparison.",
+"D": "The maximum allowable absolute difference between two values."
+},
+"correct_option": "D",
+"subtopic": "Absolute vs Relative Tolerance",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q6",
+"question": "When comparing values that are very close to zero, why is relative tolerance (rel_tol) often insufficient?",
+"options": {
+"A": "Relative tolerance scales with the magnitude, which is near zero.",
+"B": "Relative tolerance only works for integers.",
+"C": "Zero has no binary representation.",
+"D": "The math module disables rel_tol for negative numbers."
+},
+"correct_option": "A",
+"subtopic": "Absolute vs Relative Tolerance",
+"complexity": 3,
+"fallback_question_id": "Q5"
+},
+{
+"id": "Q7",
+"question": "Which module provides a way to perform decimal floating-point arithmetic with user-defined precision, making it ideal for financial applications?",
+"options": {
+"A": "math",
+"B": "fractions",
+"C": "decimal",
+"D": "numbers"
+},
+"correct_option": "C",
+"subtopic": "When to Use Decimal",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q8",
+"question": "When initializing a 'Decimal' object to maintain exact precision, which input format is preferred?",
+"options": {
+"A": "Decimal(0.1)",
+"B": "Decimal('0.1')",
+"C": "Decimal(1/10)",
+"D": "Decimal(float(0.1))"
+},
+"correct_option": "B",
+"subtopic": "When to Use Decimal",
+"complexity": 2,
+"fallback_question_id": "Q7"
+},
+{
+"id": "Q9",
+"question": "Which module should be used when you need to represent a rational number like 1/3 exactly without any rounding error?",
+"options": {
+"A": "math",
+"B": "decimal",
+"C": "fractions",
+"D": "statistics"
+},
+"correct_option": "C",
+"subtopic": "When to Use Fractions",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q10",
+"question": "What happens to the result if you perform an arithmetic operation between a 'Fraction' and a 'float'?",
+"options": {
+"A": "The result is a Fraction.",
+"B": "The result is a float.",
+"C": "Python raises a TypeError.",
+"D": "The float is automatically rounded to an integer."
+},
+"correct_option": "B",
+"subtopic": "When to Use Fractions",
+"complexity": 2,
+"fallback_question_id": "Q9"
+},
+{
+  "id": "Q10A",
+  "question": "What is a key consequence of performing arithmetic between a Fraction and a float in Python?",
+  "options": {
+    "A": "The float is converted to a Fraction, preserving exact precision.",
+    "B": "Both operands are promoted to Decimal automatically.",
+    "C": "The Fraction is converted to a float, which may introduce precision loss.",
+    "D": "Python raises a TypeError to prevent mixed-type arithmetic."
+  },
+  "correct_option": "C",
+  "subtopic": "When to Use Fractions",
+  "complexity": 3,
+  "fallback_question_id": "Q9"
+},
+{
+"id": "Q11",
+"question": "What is the term for the phenomenon where errors grow as you repeatedly add floating-point numbers in a loop?",
+"options": {
+"A": "Syntax decay",
+"B": "Accumulation error",
+"C": "Integer overflow",
+"D": "Stack overflow"
+},
+"correct_option": "B",
+"subtopic": "Accumulation Errors in Loops",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q12",
+"question": "If you add 0.0001 to a variable 10,000 times in a loop, how will the final sum likely compare to exactly 1.0?",
+"options": {
+"A": "It will be exactly 1.0.",
+"B": "It will be slightly different from 1.0 due to precision loss at each step.",
+"C": "Python will automatically correct the error.",
+"D": "It will cause the loop to run infinitely."
+},
+"correct_option": "B",
+"subtopic": "Accumulation Errors in Loops",
+"complexity": 2,
+"fallback_question_id": "Q11"
+},
+{
+"id": "Q13",
+"question": "Which function provides a more accurate way to sum an iterable of floating-point numbers by tracking intermediate partial sums?",
+"options": {
+"A": "sum()",
+"B": "math.fsum()",
+"C": "math.summation()",
+"D": "statistics.sum()"
+},
+"correct_option": "B",
+"subtopic": "Summation Strategies",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q14",
+"question": "Why is 'math.fsum()' considered superior to the built-in 'sum()' for a list of floating-point numbers?",
+"options": {
+"A": "It is written in assembly for speed.",
+"B": "It avoids multiple precision losses by using an accurate summation algorithm.",
+"C": "It automatically converts floats to integers.",
+"D": "It can only be used with the decimal module."
+},
+"correct_option": "B",
+"subtopic": "Summation Strategies",
+"complexity": 2,
+"fallback_question_id": "Q13"
+},
+{
+"id": "Q15",
+"question": "What is the standard way to check if float 'a' is equal to float 'b' considering numerical stability?",
+"options": {
+"A": "a == b",
+"B": "abs(a - b) < epsilon",
+"C": "round(a) == round(b)",
+"D": "a is b"
+},
+"correct_option": "B",
+"subtopic": "Comparing Floating-Point Numbers",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q16",
+"question": "When comparing two very large floating-point numbers, why is a fixed small 'epsilon' (absolute difference) often a poor choice?",
+"options": {
+"A": "Large floats have larger gaps between representable numbers.",
+"B": "Epsilon only works for negative numbers.",
+"C": "Large floats are always exact.",
+"D": "Memory constraints prevent small comparisons on large numbers."
+},
+"correct_option": "A",
+"subtopic": "Comparing Floating-Point Numbers",
+"complexity": 3,
+"fallback_question_id": "Q15"
+}
+]
+}

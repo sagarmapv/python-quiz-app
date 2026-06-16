@@ -1,0 +1,215 @@
+{
+"topic": "Virtual Environments and Packages",
+"questions": [
+{
+"id": "Q1",
+"question": "What is the primary purpose of using a Python virtual environment?",
+"options": {
+"A": "To speed up the execution of Python scripts.",
+"B": "To allow different applications to have different, isolated dependencies.",
+"C": "To provide a GUI for managing Python packages.",
+"D": "To encrypt Python source code for security."
+},
+"correct_option": "B",
+"subtopic": "Introduction",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q2",
+"question": "In a scenario where Application A requires version 1.0 of a library and Application B requires version 2.0 of the same library, why is a global Python installation problematic?",
+"options": {
+"A": "Global installations cannot run more than one application at a time.",
+"B": "Python can only have one version of a particular library installed globally at once.",
+"C": "Version 2.0 would automatically delete Application A's source code.",
+"D": "Global installations require administrative privileges to run any script."
+},
+"correct_option": "B",
+"subtopic": "Introduction",
+"complexity": 2,
+"fallback_question_id": "Q1"
+},
+{
+"id": "Q3",
+"question": "Which module in the Python standard library is used for creating virtual environments?",
+"options": {
+"A": "pip",
+"B": "venv",
+"C": "virtualenv",
+"D": "env"
+},
+"correct_option": "B",
+"subtopic": "Creating Virtual Environments",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q4",
+"question": "When the command 'python -m venv tutorial_env' is executed, what is 'tutorial_env'?",
+"options": {
+"A": "The name of the Python version to be used.",
+"B": "The target directory where the virtual environment will be created.",
+"C": "An optional flag to enable system site-packages.",
+"D": "The username of the environment administrator."
+},
+"correct_option": "B",
+"subtopic": "Creating Virtual Environments",
+"complexity": 2,
+"fallback_question_id": "Q3"
+},
+{
+"id": "Q5",
+"question": "Which command is commonly used to create a new virtual environment in a folder named 'env'?",
+"options": {
+"A": "python -m venv env",
+"B": "python create venv env",
+"C": "pip install venv env",
+"D": "venv make env"
+},
+"correct_option": "A",
+"subtopic": "Creating Virtual Environments",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q6",
+"question": "What is the conceptual result of 'activating' a virtual environment in a shell?",
+"options": {
+"A": "It compiles all Python files in the directory to machine code.",
+"B": "It modifies the shell's PATH variable to prioritize the environment's bin/Scripts directory.",
+"C": "It prevents the computer from accessing the internet.",
+"D": "It creates a permanent symlink in the root system directory."
+},
+"correct_option": "B",
+"subtopic": "Creating Virtual Environments",
+"complexity": 3,
+"fallback_question_id": "Q3"
+},
+{
+"id": "Q7",
+"question": "Which pip command is used to install the latest version of a package?",
+"options": {
+"A": "pip get <package>",
+"B": "pip install <package>",
+"C": "pip add <package>",
+"D": "pip download <package>"
+},
+"correct_option": "B",
+"subtopic": "Managing Packages with pip",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q8",
+"question": "How can a user install version 2.6.0 specifically of a package named 'requests'?",
+"options": {
+"A": "pip install requests@2.6.0",
+"B": "pip install requests==2.6.0",
+"C": "pip install requests:2.6.0",
+"D": "pip install requests v2.6.0"
+},
+"correct_option": "B",
+"subtopic": "Managing Packages with pip",
+"complexity": 2,
+"fallback_question_id": "Q7"
+},
+{
+"id": "Q9",
+"question": "What occurs when the command 'pip install --upgrade requests' is run if version 2.20.0 is installed but 2.25.0 is available?",
+"options": {
+"A": "Pip will install 2.25.0 and keep 2.20.0 in a subfolder.",
+"B": "Pip will uninstall 2.20.0 and install 2.25.0.",
+"C": "Pip will raise an error because the package already exists.",
+"D": "Pip will only update the documentation for requests."
+},
+"correct_option": "B",
+"subtopic": "Managing Packages with pip",
+"complexity": 3,
+"fallback_question_id": "Q7"
+},
+{
+"id": "Q10",
+"question": "Which command produces a list of installed packages in the requirements format expected by 'pip install -r'?",
+"options": {
+"A": "pip list",
+"B": "pip show",
+"C": "pip freeze",
+"D": "pip report"
+},
+"correct_option": "C",
+"subtopic": "Managing Packages with pip",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q11",
+"question": "If you have a file named 'requirements.txt', what is the correct command to install all libraries listed in it?",
+"options": {
+"A": "pip install requirements.txt",
+"B": "pip install -r requirements.txt",
+"C": "pip use requirements.txt",
+"D": "pip load requirements.txt"
+},
+"correct_option": "B",
+"subtopic": "Managing Packages with pip",
+"complexity": 2,
+"fallback_question_id": "Q10"
+},
+{
+"id": "Q12",
+"question": "Which command would you use to see the metadata (such as the summary and location) of a specific installed package named 'novas'?",
+"options": {
+"A": "pip list novas",
+"B": "pip info novas",
+"C": "pip show novas",
+"D": "pip metadata novas"
+},
+"correct_option": "C",
+"subtopic": "Managing Packages with pip",
+"complexity": 3,
+"fallback_question_id": "Q10"
+},
+{
+"id": "Q13",
+"question": "Which command is used to exit a virtual environment and return to the system's default Python?",
+"options": {
+"A": "exit",
+"B": "stop",
+"C": "deactivate",
+"D": "close"
+},
+"correct_option": "C",
+"subtopic": "Creating Virtual Environments",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q14",
+"question": "Why does the command to activate a virtual environment differ between Windows and Unix-based systems?",
+"options": {
+"A": "Windows doesn't support virtual environments natively.",
+"B": "The environment's scripts are located in 'Scripts' on Windows and 'bin' on Unix, reflecting OS-specific conventions.",
+"C": "Unix systems require Python to be reinstalled for every environment.",
+"D": "Windows requires a separate license for pip use."
+},
+"correct_option": "B",
+"subtopic": "Creating Virtual Environments",
+"complexity": 2,
+"fallback_question_id": "Q13"
+},
+{
+"id": "Q15",
+"question": "When a virtual environment is active, where does Python look for third-party libraries first?",
+"options": {
+"A": "The global site-packages directory of the OS.",
+"B": "The site-packages directory within the virtual environment folder.",
+"C": "The user's Documents folder.",
+"D": "The Python source code repository on GitHub."
+},
+"correct_option": "B",
+"subtopic": "Introduction",
+"complexity": 3,
+"fallback_question_id": "Q1"
+}
+]
+}

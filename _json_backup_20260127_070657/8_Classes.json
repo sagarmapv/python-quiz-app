@@ -1,0 +1,439 @@
+{
+"topic": "Classes",
+"questions": [
+{
+"id": "Q1",
+"question": "In Python, what is the term used when multiple names (in different scopes) are bound to the same object?",
+"options": {
+"A": "Shadowing",
+"B": "Aliasing",
+"C": "Cloning",
+"D": "Encapsulation"
+},
+"correct_option": "B",
+"subtopic": "A Word About Names and Objects",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q2",
+"question": "If 'a' and 'b' are aliased (bound to the same list object), what happens to 'b' if an element in 'a' is modified?",
+"options": {
+"A": "Only 'a' is modified; 'b' remains unchanged.",
+"B": "The modification is reflected when accessing 'b'.",
+"C": "Python raises a ReassignmentError.",
+"D": "'b' is automatically unbound from the object."
+},
+"correct_option": "B",
+"subtopic": "A Word About Names and Objects",
+"complexity": 2,
+"fallback_question_id": "Q1"
+},
+{
+"id": "Q3",
+"question": "What is a namespace in Python?",
+"options": {
+"A": "A list of all keywords in the language.",
+"B": "A mapping from names to objects.",
+"C": "A directory containing Python modules.",
+"D": "A specific type of class used for storage."
+},
+"correct_option": "B",
+"subtopic": "Python Scopes and Namespaces",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q4",
+"question": "Which of the following describes the order in which Python searches scopes for a name (from innermost to outermost)?",
+"options": {
+"A": "Global -> Local -> Built-in -> Enclosing",
+"B": "Local -> Enclosing -> Global -> Built-in",
+"C": "Built-in -> Global -> Enclosing -> Local",
+"D": "Local -> Global -> Enclosing -> Built-in"
+},
+"correct_option": "B",
+"subtopic": "Python Scopes and Namespaces",
+"complexity": 2,
+"fallback_question_id": "Q3"
+},
+{
+"id": "Q5",
+"question": "Which keyword is used to indicate that a variable lives in an enclosing scope and should be rebound there?",
+"options": {
+"A": "global",
+"B": "outer",
+"C": "nonlocal",
+"D": "base"
+},
+"correct_option": "C",
+"subtopic": "Scopes and Namespaces Example",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q6",
+"question": "What happens if you assign to a name in a local scope without using 'global' or 'nonlocal' when that name already exists in an outer scope?",
+"options": {
+"A": "It updates the outer scope variable.",
+"B": "It creates a new local variable, shadowing the outer one.",
+"C": "It raises a NameError.",
+"D": "It results in a SyntaxError during execution."
+},
+"correct_option": "B",
+"subtopic": "Scopes and Namespaces Example",
+"complexity": 2,
+"fallback_question_id": "Q5"
+},
+{
+"id": "Q7",
+"question": "What is the correct syntax to begin a class definition in Python?",
+"options": {
+"A": "def class MyClass:",
+"B": "class MyClass():",
+"C": "Class MyClass:",
+"D": "MyClass = class():"
+},
+"correct_option": "B",
+"subtopic": "Class Definition Syntax",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q8",
+"question": "When is a class definition executed in Python?",
+"options": {
+"A": "Only when an instance of the class is created.",
+"B": "When the containing module is imported or run.",
+"C": "Every time a method of the class is called.",
+"D": "After the entire script has finished parsing."
+},
+"correct_option": "B",
+"subtopic": "Class Definition Syntax",
+"complexity": 2,
+"fallback_question_id": "Q7"
+},
+{
+"id": "Q9",
+"question": "If a class 'C' defines a variable 'x = 1', how can you access 'x' without creating an instance?",
+"options": {
+"A": "C.x",
+"B": "C->x",
+"C": "get(C, x)",
+"D": "Class(C).x"
+},
+"correct_option": "A",
+"subtopic": "Class Objects",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q10",
+"question": "What occurs if you assign a new value to a class attribute using 'MyClass.attr = value'?",
+"options": {
+"A": "It only affects new instances of MyClass.",
+"B": "It raises an AttributeError because class objects are immutable.",
+"C": "The change is immediately visible to all existing instances of the class.",
+"D": "It creates a local copy of 'attr' in the current module scope."
+},
+"correct_option": "C",
+"subtopic": "Class Objects",
+"complexity": 2,
+"fallback_question_id": "Q9"
+},
+{
+"id": "Q11",
+"question": "Which method is automatically called when a class instance is created to initialize its state?",
+"options": {
+"A": "__new__",
+"B": "__start__",
+"C": "__init__",
+"D": "__call__"
+},
+"correct_option": "C",
+"subtopic": "Instance Objects",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q12",
+"question": "If 'x' is an instance of 'MyClass', what happens if you execute 'x.new_attr = 5' when 'new_attr' was not defined in the class?",
+"options": {
+"A": "It raises an AttributeError.",
+"B": "It adds 'new_attr' to the class definition.",
+"C": "It adds 'new_attr' to instance 'x' only.",
+"D": "It results in a SyntaxError."
+},
+"correct_option": "C",
+"subtopic": "Instance Objects",
+"complexity": 2,
+"fallback_question_id": "Q11"
+},
+{
+"id": "Q13",
+"question": "In a method definition, what is the convention for naming the first argument that represents the instance?",
+"options": {
+"A": "this",
+"B": "self",
+"C": "inst",
+"D": "cls"
+},
+"correct_option": "B",
+"subtopic": "Method Objects",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q14",
+"question": "If 'xf' is a method object (e.g., 'xf = x.f'), and 'x.f()' is called, what is passed as the first argument to the underlying function?",
+"options": {
+"A": "None",
+"B": "The string name of the method.",
+"C": "The instance object 'x'.",
+"D": "The class object 'MyClass'."
+},
+"correct_option": "C",
+"subtopic": "Method Objects",
+"complexity": 2,
+"fallback_question_id": "Q13"
+},
+{
+"id": "Q15",
+"question": "Which type of variable is shared by all instances of a class?",
+"options": {
+"A": "Instance variable",
+"B": "Global variable",
+"C": "Class variable",
+"D": "Local variable"
+},
+"correct_option": "C",
+"subtopic": "Class and Instance Variables",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q16",
+"question": "What is a common pitfall when using a mutable object (like a list) as a class variable?",
+"options": {
+"A": "The list will be inaccessible to instances.",
+"B": "The list will be cleared every time a new instance is created.",
+"C": "All instances will share and modify the same list object.",
+"D": "Python will raise a MutableAttributeError."
+},
+"correct_option": "C",
+"subtopic": "Class and Instance Variables",
+"complexity": 3,
+"fallback_question_id": "Q15"
+},
+{
+"id": "Q17",
+"question": "What happens if an instance attribute and a class attribute have the same name?",
+"options": {
+"A": "The class attribute takes priority.",
+"B": "An AttributeError is raised.",
+"C": "Attribute lookup prioritizes the instance attribute.",
+"D": "Both attributes are deleted."
+},
+"correct_option": "C",
+"subtopic": "Random Remarks",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q18",
+"question": "Can a method call another method of the same instance?",
+"options": {
+"A": "No, methods are isolated.",
+"B": "Yes, by using the 'self' argument (e.g., self.other_method()).",
+"C": "Yes, but only if the methods are defined in the same line.",
+"D": "Yes, by calling the method name directly without a prefix."
+},
+"correct_option": "B",
+"subtopic": "Random Remarks",
+"complexity": 2,
+"fallback_question_id": "Q17"
+},
+{
+"id": "Q19",
+"question": "How do you define a class 'Derived' that inherits from 'Base'?",
+"options": {
+"A": "class Derived(Base):",
+"B": "class Derived extends Base:",
+"C": "class Derived : public Base:",
+"D": "class Derived < Base:"
+},
+"correct_option": "A",
+"subtopic": "Inheritance",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q20",
+"question": "Which built-in function is used to check if an object is an instance of a specific class or a derived class?",
+"options": {
+"A": "issubclass()",
+"B": "isinstance()",
+"C": "typecheck()",
+"D": "hasattribute()"
+},
+"correct_option": "B",
+"subtopic": "Inheritance",
+"complexity": 2,
+"fallback_question_id": "Q19"
+},
+{
+"id": "Q21",
+"question": "In multiple inheritance (e.g., 'class Derived(Base1, Base2, Base3):'), what is the search order for attributes?",
+"options": {
+"A": "Randomly chosen at runtime.",
+"B": "Determined by the Method Resolution Order (MRO).",
+"C": "Breadth-first only.",
+"D": "Right-to-left exclusively."
+},
+"correct_option": "B",
+"subtopic": "Multiple Inheritance",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q22",
+"question": "When searching for an attribute in a multiple inheritance hierarchy, what does Python use to determine the path?",
+"options": {
+"A": "The **all** list.",
+"B": "The Method Resolution Order (MRO).",
+"C": "The **dict** of the first base class only.",
+"D": "The sys.path variable."
+},
+"correct_option": "B",
+"subtopic": "Multiple Inheritance",
+"complexity": 2,
+"fallback_question_id": "Q21"
+},
+{
+"id": "Q23",
+"question": "How do you signal that a class member is intended to be 'private' using name mangling?",
+"options": {
+"A": "Use a single underscore prefix (e.g., _var).",
+"B": "Use at least two leading underscores and at most one trailing underscore (e.g., __var).",
+"C": "Use the 'private' keyword.",
+"D": "Surround the name with double underscores (e.g., **var**)."
+},
+"correct_option": "B",
+"subtopic": "Private Variables",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q24",
+"question": "If a class 'Mapping' has a mangled private variable '__update', what is its actual name stored in the instance's **dict**?",
+"options": {
+"A": "__Mapping__update",
+"B": "_Mapping__update",
+"C": "__update",
+"D": "Mapping.__update"
+},
+"correct_option": "B",
+"subtopic": "Private Variables",
+"complexity": 3,
+"fallback_question_id": "Q23"
+},
+{
+"id": "Q25",
+"question": "What is a valid use for an 'empty' class (e.g., 'class Employee: pass') in Python?",
+"options": {
+"A": "It cannot be used; it raises a TypeError.",
+"B": "To create a structure-like object by attaching arbitrary data attributes.",
+"C": "To act as a placeholder for a module.",
+"D": "To increase the recursion limit."
+},
+"correct_option": "B",
+"subtopic": "Odds and Ends",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q26",
+"question": "Which two methods must a class implement to support the iterator protocol?",
+"options": {
+"A": "**next**() and **stop**()",
+"B": "**iter**() and **next**()",
+"C": "**begin**() and **end**()",
+"D": "**getitem**() and **len**()"
+},
+"correct_option": "B",
+"subtopic": "Iterators",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q27",
+"question": "What exception should be raised by an iterator's **next**() method when there are no more elements?",
+"options": {
+"A": "EOFError",
+"B": "StopIteration",
+"C": "IndexError",
+"D": "GeneratorExit"
+},
+"correct_option": "B",
+"subtopic": "Iterators",
+"complexity": 2,
+"fallback_question_id": "Q26"
+},
+{
+"id": "Q28",
+"question": "What is the primary keyword used in a generator function to return data while maintaining the function's state?",
+"options": {
+"A": "return",
+"B": "yield",
+"C": "produce",
+"D": "send"
+},
+"correct_option": "B",
+"subtopic": "Generators",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q29",
+"question": "What happens to the local variables of a generator function when 'yield' is encountered?",
+"options": {
+"A": "They are deleted to save memory.",
+"B": "They are returned to the caller.",
+"C": "They are suspended and preserved until the next call.",
+"D": "They are moved to the global scope."
+},
+"correct_option": "C",
+"subtopic": "Generators",
+"complexity": 2,
+"fallback_question_id": "Q28"
+},
+{
+"id": "Q30",
+"question": "Which delimiters are used to define a generator expression?",
+"options": {
+"A": "[ ]",
+"B": "{ }",
+"C": "( )",
+"D": "< >"
+},
+"correct_option": "C",
+"subtopic": "Generator Expressions",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q31",
+"question": "Why would one prefer a generator expression over a list comprehension for a large dataset?",
+"options": {
+"A": "It is faster for small datasets.",
+"B": "It supports more complex logic.",
+"C": "It is more memory efficient because it generates values on demand.",
+"D": "It can be indexed and sliced."
+},
+"correct_option": "C",
+"subtopic": "Generator Expressions",
+"complexity": 2,
+"fallback_question_id": "Q30"
+}
+]
+}

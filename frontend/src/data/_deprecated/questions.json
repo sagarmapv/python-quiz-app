@@ -1,0 +1,35 @@
+{
+  "topic": "Using the Python Interpreter",
+  "questions": [
+    {
+      "id": "Q1",
+      "question": "What is the standard command used to invoke the Python 3 interpreter on most Unix-based systems?",
+      "options": {
+        "A": "python",
+        "B": "py",
+        "C": "python3",
+        "D": "python.exe"
+      }
+    },
+    {
+      "id": "Q2",
+      "question": "When invoking the interpreter with 'python3 < script.py', how does the interpreter behave regarding the interactive prompt?",
+      "options": {
+        "A": "It displays '>>>' for every line executed.",
+        "B": "It does not display any prompts.",
+        "C": "It displays prompts only if the script contains an error.",
+        "D": "It displays '...' for multi-line blocks only."
+      }
+    },
+    {
+      "id": "Q3",
+      "question": "Which standard library module must be imported to access command-line arguments passed to a Python script?",
+      "options": {
+        "A": "os",
+        "B": "env",
+        "C": "sys",
+        "D": "interpreter"
+      }
+    }
+  ]
+}

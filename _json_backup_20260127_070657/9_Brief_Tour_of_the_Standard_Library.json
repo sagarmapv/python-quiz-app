@@ -1,0 +1,355 @@
+{
+"topic": "Brief Tour of the Standard Library",
+"questions": [
+{
+"id": "Q1",
+"question": "Which module provides functions for interacting with the operating system, such as changing the current working directory?",
+"options": {
+"A": "sys",
+"B": "os",
+"C": "shutil",
+"D": "pathlib"
+},
+"correct_option": "B",
+"subtopic": "Operating System Interface",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q2",
+"question": "Which module provides a higher-level interface for daily file management tasks such as copying and moving files?",
+"options": {
+"A": "os",
+"B": "glob",
+"C": "shutil",
+"D": "sys"
+},
+"correct_option": "C",
+"subtopic": "Operating System Interface",
+"complexity": 2,
+"fallback_question_id": "Q1"
+},
+{
+"id": "Q3",
+"question": "Which module is designed for making file lists from directory wildcard searches?",
+"options": {
+"A": "os",
+"B": "re",
+"C": "glob",
+"D": "fnmatch"
+},
+"correct_option": "C",
+"subtopic": "File Wildcards",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q4",
+"question": "To programmatically retrieve a list of all '.py' files in the current directory, which function is most appropriate?",
+"options": {
+"A": "os.listdir('.py')",
+"B": "glob.glob('*.py')",
+"C": "sys.argv('*.py')",
+"D": "re.match('*.py')"
+},
+"correct_option": "B",
+"subtopic": "File Wildcards",
+"complexity": 2,
+"fallback_question_id": "Q3"
+},
+{
+"id": "Q5",
+"question": "In which module are command line arguments stored as a list?",
+"options": {
+"A": "os",
+"B": "argparse",
+"C": "sys",
+"D": "shutil"
+},
+"correct_option": "C",
+"subtopic": "Command Line Arguments",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q6",
+"question": "When running 'python script.py arg1 arg2', what is stored at index 0 of the command line argument list?",
+"options": {
+"A": "python",
+"B": "script.py",
+"C": "arg1",
+"D": "arg2"
+},
+"correct_option": "B",
+"subtopic": "Command Line Arguments",
+"complexity": 2,
+"fallback_question_id": "Q5"
+},
+{
+"id": "Q7",
+"question": "Which stream should be used to output error messages so they remain visible even when standard output is redirected?",
+"options": {
+"A": "sys.stdin",
+"B": "sys.stdout",
+"C": "sys.stderr",
+"D": "os.stderr"
+},
+"correct_option": "C",
+"subtopic": "Error Output Redirection and Program Termination",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q8",
+"question": "What is the most direct way to terminate a Python script and return an exit code?",
+"options": {
+"A": "exit()",
+"B": "quit()",
+"C": "sys.exit()",
+"D": "os.kill()"
+},
+"correct_option": "C",
+"subtopic": "Error Output Redirection and Program Termination",
+"complexity": 2,
+"fallback_question_id": "Q7"
+},
+{
+"id": "Q9",
+"question": "Which module provides tools for string pattern matching using regular expressions?",
+"options": {
+"A": "string",
+"B": "re",
+"C": "glob",
+"D": "difflib"
+},
+"correct_option": "B",
+"subtopic": "String Pattern Matching",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q10",
+"question": "When only the first occurrence of a pattern is required from a string, which 're' function is most efficient?",
+"options": {
+"A": "re.findall()",
+"B": "re.search()",
+"C": "re.split()",
+"D": "re.sub()"
+},
+"correct_option": "B",
+"subtopic": "String Pattern Matching",
+"complexity": 2,
+"fallback_question_id": "Q9"
+},
+{
+"id": "Q11",
+"question": "Which module provides access to C library functions for floating point math?",
+"options": {
+"A": "decimal",
+"B": "math",
+"C": "statistics",
+"D": "random"
+},
+"correct_option": "B",
+"subtopic": "Mathematics",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q12",
+"question": "To select a single random element from a non-empty sequence, which module and function should be used?",
+"options": {
+"A": "math.random()",
+"B": "random.choice()",
+"C": "statistics.mean()",
+"D": "random.sample()"
+},
+"correct_option": "B",
+"subtopic": "Mathematics",
+"complexity": 2,
+"fallback_question_id": "Q11"
+},
+{
+"id": "Q13",
+"question": "Which module is designed to calculate basic properties like mean and median for a data set?",
+"options": {
+"A": "math",
+"B": "random",
+"C": "statistics",
+"D": "fractions"
+},
+"correct_option": "C",
+"subtopic": "Mathematics",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q14",
+"question": "Which module is used for fetching data from URLs?",
+"options": {
+"A": "smtplib",
+"B": "urllib.request",
+"C": "http.server",
+"D": "socket"
+},
+"correct_option": "B",
+"subtopic": "Internet Access",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q15",
+"question": "If you need to send an email through a Python script, which module provides the necessary protocol implementation?",
+"options": {
+"A": "urllib.request",
+"B": "poplib",
+"C": "smtplib",
+"D": "imaplib"
+},
+"correct_option": "C",
+"subtopic": "Internet Access",
+"complexity": 2,
+"fallback_question_id": "Q14"
+},
+{
+"id": "Q16",
+"question": "Which module provides classes for manipulating dates and times in both simple and complex ways?",
+"options": {
+"A": "time",
+"B": "calendar",
+"C": "datetime",
+"D": "zoneinfo"
+},
+"correct_option": "C",
+"subtopic": "Dates and Times",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q17",
+"question": "To perform arithmetic on dates, such as adding 5 days to a date, which object from the 'datetime' module is used?",
+"options": {
+"A": "date",
+"B": "time",
+"C": "timedelta",
+"D": "timezone"
+},
+"correct_option": "C",
+"subtopic": "Dates and Times",
+"complexity": 2,
+"fallback_question_id": "Q16"
+},
+{
+"id": "Q18",
+"question": "Which module supports the 'zip' archiving and compression format directly?",
+"options": {
+"A": "zlib",
+"B": "gzip",
+"C": "zipfile",
+"D": "tarfile"
+},
+"correct_option": "C",
+"subtopic": "Data Compression",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q19",
+"question": "Which module provides a lower-level interface for data compression using the 'zlib' library specifically for data streams?",
+"options": {
+"A": "zipfile",
+"B": "bz2",
+"C": "zlib",
+"D": "lzma"
+},
+"correct_option": "C",
+"subtopic": "Data Compression",
+"complexity": 2,
+"fallback_question_id": "Q18"
+},
+{
+"id": "Q20",
+"question": "Which module is used to measure the execution time of small code snippets?",
+"options": {
+"A": "time",
+"B": "profile",
+"C": "timeit",
+"D": "pstats"
+},
+"correct_option": "C",
+"subtopic": "Performance Measurement",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q21",
+"question": "Why is 'timeit' generally preferred over using manual calls to 'time.time()' for performance benchmarking?",
+"options": {
+"A": "It automatically handles different OS clock resolutions.",
+"B": "It calculates the space complexity as well.",
+"C": "It is the only module that can measure C extensions.",
+"D": "It prevents the OS from running other background tasks."
+},
+"correct_option": "A",
+"subtopic": "Performance Measurement",
+"complexity": 2,
+"fallback_question_id": "Q20"
+},
+{
+"id": "Q22",
+"question": "Which module scans for and executes tests embedded within a program's docstrings?",
+"options": {
+"A": "unittest",
+"B": "pytest",
+"C": "doctest",
+"D": "test"
+},
+"correct_option": "C",
+"subtopic": "Quality Control",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q23",
+"question": "When a developer needs to maintain a separate file for a complex suite of tests, which standard library framework is the standard choice?",
+"options": {
+"A": "doctest",
+"B": "unittest",
+"C": "shutil",
+"D": "sys"
+},
+"correct_option": "B",
+"subtopic": "Quality Control",
+"complexity": 2,
+"fallback_question_id": "Q22"
+},
+{
+"id": "Q24",
+"question": "What is meant by Python being a 'Batteries Included' language?",
+"options": {
+"A": "It comes pre-installed on most hardware devices.",
+"B": "It includes a large, sophisticated standard library for common tasks.",
+"C": "It does not require an external compiler to run.",
+"D": "It has built-in support for physical battery monitoring."
+},
+"correct_option": "B",
+"subtopic": "Batteries Included",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q25",
+"question": "Which module would a developer use to process data specifically formatted for exchange between spreadsheets and databases?",
+"options": {
+"A": "json",
+"B": "xml",
+"C": "csv",
+"D": "sqlite3"
+},
+"correct_option": "C",
+"subtopic": "Batteries Included",
+"complexity": 2,
+"fallback_question_id": "Q24"
+}
+]
+}

@@ -1,0 +1,299 @@
+{
+"topic": "Errors and Exceptions",
+"questions": [
+{
+"id": "Q1",
+"question": "Which of the following is true regarding syntax errors?",
+"options": {
+"A": "They occur during the execution of the program.",
+"B": "They are also known as parsing errors.",
+"C": "They can be handled using a try-except block.",
+"D": "They only occur in the interactive interpreter."
+},
+"correct_option": "B",
+"subtopic": "Syntax Errors",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q2",
+"question": "In the traceback of a syntax error, what does the small 'arrow' (caret) typically point to?",
+"options": {
+"A": "The line where the code finished executing.",
+"B": "The earliest point in the line where the error was detected.",
+"C": "The variable that caused the memory leak.",
+"D": "The recommendation for how to fix the code."
+},
+"correct_option": "B",
+"subtopic": "Syntax Errors",
+"complexity": 2,
+"fallback_question_id": "Q1"
+},
+{
+"id": "Q3",
+"question": "What is the general term for errors detected during execution that are not unconditionally fatal?",
+"options": {
+"A": "Syntax Errors",
+"B": "Parsing Errors",
+"C": "Exceptions",
+"D": "System Failures"
+},
+"correct_option": "C",
+"subtopic": "Exceptions",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q4",
+"question": "Which exception is raised when a local or global name is not found?",
+"options": {
+"A": "TypeError",
+"B": "ValueError",
+"C": "NameError",
+"D": "AttributeError"
+},
+"correct_option": "C",
+"subtopic": "Exceptions",
+"complexity": 2,
+"fallback_question_id": "Q3"
+},
+{
+"id": "Q5",
+"question": "Which clause in a try statement is executed if the code in the try suite does NOT raise an exception?",
+"options": {
+"A": "except",
+"B": "finally",
+"C": "else",
+"D": "catch"
+},
+"correct_option": "C",
+"subtopic": "Handling Exceptions",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q6",
+"question": "How should multiple exception types be handled in a single 'except' clause?",
+"options": {
+"A": "except (RuntimeError, TypeError, NameError):",
+"B": "except RuntimeError or TypeError or NameError:",
+"C": "except [RuntimeError, TypeError, NameError]:",
+"D": "except RuntimeError, TypeError, NameError:"
+},
+"correct_option": "A",
+"subtopic": "Handling Exceptions",
+"complexity": 2,
+"fallback_question_id": "Q5"
+},
+{
+"id": "Q7",
+"question": "If an exception occurs that does not match any 'except' clause in a nested try statement, what happens?",
+"options": {
+"A": "The program crashes immediately.",
+"B": "The exception is ignored and execution continues.",
+"C": "It is passed to outer try statements.",
+"D": "The 'else' clause of the current try block is executed."
+},
+"correct_option": "C",
+"subtopic": "Handling Exceptions",
+"complexity": 3,
+"fallback_question_id": "Q5"
+},
+{
+"id": "Q8",
+"question": "Which keyword allows a programmer to force a specific exception to occur?",
+"options": {
+"A": "throw",
+"B": "raise",
+"C": "trigger",
+"D": "except"
+},
+"correct_option": "B",
+"subtopic": "Raising Exceptions",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q9",
+"question": "What is the effect of using 'raise' without any arguments inside an except block?",
+"options": {
+"A": "It clears the current exception.",
+"B": "It raises a RuntimeError.",
+"C": "It re-raises the exception that is currently being handled.",
+"D": "It stops the execution and prints a blank line."
+},
+"correct_option": "C",
+"subtopic": "Raising Exceptions",
+"complexity": 2,
+"fallback_question_id": "Q8"
+},
+{
+"id": "Q10",
+"question": "Which syntax is used to indicate that one exception is a direct consequence of another?",
+"options": {
+"A": "raise NewException from OldException",
+"B": "raise NewException with OldException",
+"C": "raise NewException cause OldException",
+"D": "raise NewException(OldException)"
+},
+"correct_option": "A",
+"subtopic": "Exception Chaining",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+  "id": "Q10A",
+  "question": "Which keyword is used to explicitly chain one exception to another?",
+  "options": {
+    "A": "cause",
+    "B": "from",
+    "C": "with",
+    "D": "chain"
+  },
+  "correct_option": "B",
+  "subtopic": "Exception Chaining",
+  "complexity": 1,
+  "fallback_question_id": null
+},
+{
+"id": "Q11",
+"question": "When using 'raise NewEx from None', what happens to the **cause** attribute of the new exception?",
+"options": {
+"A": "It is set to the previous exception.",
+"B": "Implicit exception chaining is disabled.",
+"C": "It raises a TypeError.",
+"D": "It defaults to the built-in BaseException."
+},
+"correct_option": "B",
+"subtopic": "Exception Chaining",
+"complexity": 3,
+"fallback_question_id": "Q10A"
+},
+{
+"id": "Q12",
+"question": "From which class should user-defined exceptions typically derive?",
+"options": {
+"A": "BaseException",
+"B": "Exception",
+"C": "Error",
+"D": "UserError"
+},
+"correct_option": "B",
+"subtopic": "User-defined Exceptions",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q13",
+"question": "Which clause is intended to define 'clean-up' actions that must be executed under all circumstances?",
+"options": {
+"A": "except",
+"B": "else",
+"C": "finally",
+"D": "always"
+},
+"correct_option": "C",
+"subtopic": "Defining Clean-up Actions",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q14",
+"question": "If a 'finally' clause includes a 'return' statement, what happens to a 'return' statement located in the 'try' clause?",
+"options": {
+"A": "Both values are returned as a tuple.",
+"B": "The 'try' clause return value is discarded in favor of the 'finally' return value.",
+"C": "A SyntaxError is raised.",
+"D": "The 'finally' return value is ignored."
+},
+"correct_option": "B",
+"subtopic": "Defining Clean-up Actions",
+"complexity": 3,
+"fallback_question_id": "Q13"
+},
+{
+"id": "Q15",
+"question": "Which statement is a 'predefined clean-up action' that ensures objects like files are closed promptly after use?",
+"options": {
+"A": "try...except",
+"B": "with",
+"C": "import",
+"D": "yield"
+},
+"correct_option": "B",
+"subtopic": "Predefined Clean-up Actions",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q16",
+"question": "Which object is used to group several unrelated exceptions together and raise them as one?",
+"options": {
+"A": "ExceptionList",
+"B": "ExceptionGroup",
+"C": "MultiException",
+"D": "ErrorCollection"
+},
+"correct_option": "B",
+"subtopic": "Raising and Handling Multiple Unrelated Exceptions",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q17",
+"question": "Which keyword is used to catch individual exceptions from an ExceptionGroup?",
+"options": {
+"A": "except",
+"B": "catch",
+"C": "except*",
+"D": "group-except"
+},
+"correct_option": "C",
+"subtopic": "Raising and Handling Multiple Unrelated Exceptions",
+"complexity": 2,
+"fallback_question_id": "Q16"
+},
+{
+"id": "Q18",
+"question": "Which method is used to add custom string information to an exception object after it has been created?",
+"options": {
+"A": "append_text()",
+"B": "add_note()",
+"C": "set_message()",
+"D": "update_info()"
+},
+"correct_option": "B",
+"subtopic": "Enriching Exceptions with Notes",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q19",
+"question": "Where do notes added via add_note() typically appear in the exception output?",
+"options": {
+"A": "At the very beginning of the traceback.",
+"B": "Replacing the standard exception message.",
+"C": "Following the standard exception message and traceback.",
+"D": "In a separate log file only."
+},
+"correct_option": "C",
+"subtopic": "Enriching Exceptions with Notes",
+"complexity": 2,
+"fallback_question_id": "Q18"
+},
+{
+"id": "Q20",
+"question": "What is the result of catching a specific exception type using 'except*' when multiple exceptions of that type are in an ExceptionGroup?",
+"options": {
+"A": "Only the first exception of that type is caught.",
+"B": "A new ExceptionGroup is formed containing all matching exceptions and then handled.",
+"C": "The program crashes because except* only handles single exceptions.",
+"D": "The except* block executes once for every matching exception individually."
+},
+"correct_option": "B",
+"subtopic": "Raising and Handling Multiple Unrelated Exceptions",
+"complexity": 3,
+"fallback_question_id": "Q16"
+}
+]
+}

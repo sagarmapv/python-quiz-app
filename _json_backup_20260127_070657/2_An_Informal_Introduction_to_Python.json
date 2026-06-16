@@ -1,0 +1,327 @@
+{
+"topic": "An Informal Introduction to Python",
+"questions": [
+{
+"id": "Q1",
+"question": "Which operator is used to perform floor division in Python, returning the integer quotient?",
+"options": {
+"A": "/",
+"B": "//",
+"C": "%",
+"D": "div"
+},
+"correct_option": "B",
+"subtopic": "Numbers",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q2",
+"question": "What is the result of the expression -17 // 3?",
+"options": {
+"A": "-5",
+"B": "-6",
+"C": "-5.66",
+"D": "5"
+},
+"correct_option": "B",
+"subtopic": "Numbers",
+"complexity": 2,
+"fallback_question_id": "Q1"
+},
+{
+"id": "Q3",
+"question": "Which operator is used to calculate the remainder of a division?",
+"options": {
+"A": "//",
+"B": "rem",
+"C": "%",
+"D": "/"
+},
+"correct_option": "C",
+"subtopic": "Numbers",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q4",
+"question": "In the Python interactive interpreter, what does the special variable '_' (underscore) represent?",
+"options": {
+"A": "The result of the last printed expression",
+"B": "A placeholder for private variables",
+"C": "The last Exception raised",
+"D": "A null value"
+},
+"correct_option": "A",
+"subtopic": "Using Python as a Calculator",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q5",
+"question": "If you have just calculated 'tax = 12.5 / 100' followed by 'price = 100.50' and then 'price * tax', what would the next calculation 'price + *' use as the value for '*'?",
+"options": {
+"A": "100.50",
+"B": "0.125",
+"C": "The result of price * tax",
+"D": "113.0625"
+},
+"correct_option": "C",
+"subtopic": "Using Python as a Calculator",
+"complexity": 2,
+"fallback_question_id": "Q4"
+},
+{
+"id": "Q6",
+"question": "What is the primary way to prevent backslashes from being interpreted as escape characters in a Python string literal?",
+"options": {
+"A": "Use double backslashes \\",
+"B": "Prefix the string with 'r'",
+"C": "Use triple quotes",
+"D": "Surround the string with parentheses"
+},
+"correct_option": "B",
+"subtopic": "Text",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q7",
+"question": "What is the output of: print(r'C:\\some\\name')?",
+"options": {
+"A": "C:\\some\\name",
+"B": "C:\\some\\nname",
+"C": "C:\\some (followed by a newline) ame",
+"D": "SyntaxError"
+},
+"correct_option": "A",
+"subtopic": "Text",
+"complexity": 2,
+"fallback_question_id": "Q6"
+},
+{
+"id": "Q8",
+"question": "What happens when you use an index that is too large for a string (e.g., 'Python'[10])?",
+"options": {
+"A": "It returns an empty string",
+"B": "It returns None",
+"C": "It raises an IndexError",
+"D": "It returns the last character"
+},
+"correct_option": "C",
+"subtopic": "Text",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q9",
+"question": "What is the result of the slice 'Python'[2:100]?",
+"options": {
+"A": "An IndexError is raised",
+"B": "'thon'",
+"C": "'thon' followed by 94 spaces",
+"D": "''"
+},
+"correct_option": "B",
+"subtopic": "Text",
+"complexity": 2,
+"fallback_question_id": "Q8"
+},
+{
+"id": "Q10",
+"question": "Which of the following is a characteristic of Python strings?",
+"options": {
+"A": "They can be modified in place",
+"B": "They are immutable",
+"C": "They must be terminated with a null byte",
+"D": "They only support single quotes"
+},
+"correct_option": "B",
+"subtopic": "Text",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+  "id": "Q11",
+  "question": "What is the result of the statement: word = \"Python\"; word[0] = \"J\"?",
+  "options": {
+    "A": "word becomes \"Jython\"",
+    "B": "TypeError",
+    "C": "ValueError",
+    "D": "word becomes \"J\""
+  },
+  "correct_option": "B",
+  "subtopic": "Text",
+  "complexity": 2,
+  "fallback_question_id": "Q10"
+},
+{
+"id": "Q12",
+"question": "How are two string literals handled when they are placed next to each other (e.g., 'Py' 'thon')?",
+"options": {
+"A": "They cause a SyntaxError",
+"B": "They form a tuple",
+"C": "They are automatically concatenated",
+"D": "They are treated as a list"
+},
+"correct_option": "C",
+"subtopic": "Text",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q13",
+"question": "Which statement correctly describes the behavior of slicing in Python?",
+"options": {
+"A": "The start index is excluded and the end index is included",
+"B": "The start index is included and the end index is excluded",
+"C": "Both start and end indices are excluded",
+"D": "Both start and end indices are included"
+},
+"correct_option": "B",
+"subtopic": "Text",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q14",
+"question": "Which method is used to add a single new item to the end of a list?",
+"options": {
+"A": "extend()",
+"B": "add()",
+"C": "append()",
+"D": "insert()"
+},
+"correct_option": "C",
+"subtopic": "Lists",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q15",
+"question": "What is the result of the following code?\nletters = ['a', 'b', 'c', 'd']\nletters[2:4] = ['C', 'D', 'E']\nprint(letters)",
+"options": {
+"A": "['a', 'b', 'C', 'D', 'E']",
+"B": "['a', 'b', 'c', 'd', 'C', 'D', 'E']",
+"C": "['a', 'b', 'C', 'D']",
+"D": "TypeError"
+},
+"correct_option": "A",
+"subtopic": "Lists",
+"complexity": 2,
+"fallback_question_id": "Q14"
+},
+{
+"id": "Q16",
+"question": "What is the result of letters[:] = [] given a list named 'letters'?",
+"options": {
+"A": "The list 'letters' is deleted from memory",
+"B": "All items in the list 'letters' are removed",
+"C": "A new empty list is created and 'letters' remains unchanged",
+"D": "SyntaxError"
+},
+"correct_option": "B",
+"subtopic": "Lists",
+"complexity": 3,
+"fallback_question_id": "Q14"
+},
+{
+"id": "Q17",
+"question": "In a multiple assignment like 'a, b = 0, 1', when are the expressions on the right-hand side evaluated?",
+"options": {
+"A": "Before any assignments take place",
+"B": "Left to right, updating 'a' before evaluating for 'b'",
+"C": "Only if 'a' and 'b' are already defined",
+"D": "From right to left"
+},
+"correct_option": "A",
+"subtopic": "First Steps Towards Programming",
+"complexity": 2,
+"fallback_question_id": "Q17A"
+},
+{
+  "id": "Q17A",
+  "question": "Which syntax allows assigning multiple variables in a single statement?",
+  "options": {
+    "A": "a = b = 1",
+    "B": "a, b = 1, 2",
+    "C": "assign a, b = 1, 2",
+    "D": "set a and b to 1 and 2"
+  },
+  "correct_option": "B",
+  "subtopic": "First Steps Towards Programming",
+  "complexity": 1,
+  "fallback_question_id": null
+},
+{
+"id": "Q18",
+"question": "In a 'while' loop, which value is considered true?",
+"options": {
+"A": "Any non-zero integer",
+"B": "Only the boolean literal True",
+"C": "Any non-empty string or list",
+"D": "All of the above"
+},
+"correct_option": "D",
+"subtopic": "First Steps Towards Programming",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q19",
+"question": "What does the 'end' keyword argument in the print() function do?",
+"options": {
+"A": "Stops the execution of the script",
+"B": "Defines what is printed after the output, replacing the default newline",
+"C": "Indicates the last variable to be printed",
+"D": "Forces the output to be uppercase"
+},
+"correct_option": "B",
+"subtopic": "First Steps Towards Programming",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q20",
+"question": "How is the body of a loop or condition defined in Python?",
+"options": {
+"A": "By curly braces {}",
+"B": "By 'begin' and 'end' keywords",
+"C": "By indentation",
+"D": "By parentheses ()"
+},
+"correct_option": "C",
+"subtopic": "First Steps Towards Programming",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q21",
+"question": "What is the result of '3 * "un" + "ium"'?",
+"options": {
+  "A": "\"unununium\"",
+  "B": "\"uniumuniumunium\"",
+  "C": "TypeError",
+  "D": "\"un un un ium\""
+},
+"correct_option": "A",
+"subtopic": "Text",
+"complexity": 2,
+"fallback_question_id": "Q21A"
+},
+{
+  "id": "Q21A",
+  "question": "Which operator is used to repeat a string multiple times in Python?",
+  "options": {
+    "A": "+",
+    "B": "*",
+    "C": "%",
+    "D": "//"
+  },
+  "correct_option": "B",
+  "subtopic": "Text",
+  "complexity": 1,
+  "fallback_question_id": null
+}
+]
+}

@@ -1,0 +1,299 @@
+{
+"topic": "Input and Output",
+"questions": [
+{
+"id": "Q1",
+"question": "Which function is used to get an unambiguous, developer-oriented representation of an object?",
+"options": {
+"A": "str()",
+"B": "repr()",
+"C": "format()",
+"D": "print()"
+},
+"correct_option": "B",
+"subtopic": "Fancier Output Formatting",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q2",
+"question": "What is the primary difference between str() and repr() when applied to a string object?",
+"options": {
+"A": "str() includes quotes and backslashes; repr() does not.",
+"B": "repr() includes quotes and backslashes; str() does not.",
+"C": "str() is only for numbers; repr() is for all objects.",
+"D": "There is no difference in the output for string objects."
+},
+"correct_option": "B",
+"subtopic": "Fancier Output Formatting",
+"complexity": 2,
+"fallback_question_id": "Q1"
+},
+{
+"id": "Q3",
+"question": "Which prefix is used to create a Formatted String Literal in Python?",
+"options": {
+"A": "s",
+"B": "f",
+"C": "g",
+"D": "p"
+},
+"correct_option": "B",
+"subtopic": "Formatted String Literals",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q4",
+"question": "In an f-string, which syntax is used to format a floating-point number 'pi' to three decimal places?",
+"options": {
+"A": "{pi:.3f}",
+"B": "{pi:3.f}",
+"C": "{pi(3)}",
+"D": "{pi//3}"
+},
+"correct_option": "A",
+"subtopic": "Formatted String Literals",
+"complexity": 2,
+"fallback_question_id": "Q3"
+},
+{
+"id": "Q5",
+"question": "What does the '=' specifier do inside an f-string expression, such as f'{var=}'?",
+"options": {
+"A": "Assigns a new value to 'var'.",
+"B": "Expands to the text of the expression, an equal sign, and the representation of the result.",
+"C": "Checks if 'var' is equal to the string format.",
+"D": "Ensures the output is left-aligned."
+},
+"correct_option": "B",
+"subtopic": "Formatted String Literals",
+"complexity": 3,
+"fallback_question_id": "Q3"
+},
+{
+"id": "Q6",
+"question": "Which string method allows for positional and keyword arguments to be inserted into placeholders marked by braces?",
+"options": {
+"A": "replace()",
+"B": "format()",
+"C": "insert()",
+"D": "join()"
+},
+"correct_option": "B",
+"subtopic": "The String format() Method",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q7",
+"question": "Given 'table = {\"Sjoerd\": 4127, \"Jack\": 4098}', which code correctly uses .format() to print Jack's number?",
+"options": {
+"A": "print('Jack: {0[Jack]:d}'.format(table))",
+"B": "print('Jack: {Jack}'.format(table))",
+"C": "print('Jack: {table[Jack]}'.format())",
+"D": "print('Jack: {0}'.format(table['Jack']))"
+},
+"correct_option": "D",
+"subtopic": "The String format() Method",
+"complexity": 2,
+"fallback_question_id": "Q6"
+},
+{
+"id": "Q8",
+"question": "Which method pads a numeric string on the left with zeros and understands plus and minus signs?",
+"options": {
+"A": "rjust()",
+"B": "ljust()",
+"C": "zfill()",
+"D": "center()"
+},
+"correct_option": "C",
+"subtopic": "Manual String Formatting",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q9",
+"question": "What is the result of '-3.14'.zfill(7)?",
+"options": {
+"A": "00-3.14",
+"B": "-003.14",
+"C": "-3.1400",
+"D": "0-3.140"
+},
+"correct_option": "B",
+"subtopic": "Manual String Formatting",
+"complexity": 2,
+"fallback_question_id": "Q8"
+},
+{
+"id": "Q10",
+"question": "Which operator is used for the 'old' style of string formatting in Python?",
+"options": {
+"A": "&",
+"B": "$",
+"C": "%",
+"D": "#"
+},
+"correct_option": "C",
+"subtopic": "Old string formatting",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q11",
+"question": "How do you provide values for multiple placeholders in the old '%' formatting style?",
+"options": {
+"A": "By passing a list of values.",
+"B": "By passing a tuple of values on the right of the operator.",
+"C": "By using multiple '%' operators in a row.",
+"D": "By separating values with commas without brackets."
+},
+"correct_option": "B",
+"subtopic": "Old string formatting",
+"complexity": 2,
+"fallback_question_id": "Q10"
+},
+{
+"id": "Q12",
+"question": "Which mode should be used in open() to open a file for writing, overwriting existing content?",
+"options": {
+"A": "'r'",
+"B": "'a'",
+"C": "'w'",
+"D": "'x'"
+},
+"correct_option": "C",
+"subtopic": "Reading and Writing Files",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q13",
+"question": "What is the advantage of using the 'with' keyword when dealing with file objects?",
+"options": {
+"A": "It makes the file read faster.",
+"B": "It automatically closes the file even if an exception is raised.",
+"C": "It allows the file to be opened in multiple modes simultaneously.",
+"D": "It encrypts the data being written to the file."
+},
+"correct_option": "B",
+"subtopic": "Reading and Writing Files",
+"complexity": 2,
+"fallback_question_id": "Q14A"
+},
+{
+"id": "Q14",
+"question": "When opening a non-text file (like an image), which character must be appended to the mode string?",
+"options": {
+"A": "t",
+"B": "b",
+"C": "n",
+"D": "s"
+},
+"correct_option": "B",
+"subtopic": "Reading and Writing Files",
+"complexity": 2,
+"fallback_question_id": "Q12"
+},
+{
+  "id": "Q14A",
+  "question": "Which mode character indicates binary file access in Python?",
+  "options": {
+    "A": "t",
+    "B": "b",
+    "C": "n",
+    "D": "x"
+  },
+  "correct_option": "B",
+  "subtopic": "Reading and Writing Files",
+  "complexity": 1,
+  "fallback_question_id": null
+},
+{
+"id": "Q15",
+"question": "Which method returns a string containing all the remaining bytes/characters of a file?",
+"options": {
+"A": "readline()",
+"B": "read()",
+"C": "readlines()",
+"D": "extract()"
+},
+"correct_option": "B",
+"subtopic": "Methods of File Objects",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q16",
+"question": "What does the f.tell() method return?",
+"options": {
+"A": "The name of the file.",
+"B": "The current position of the file object in the file.",
+"C": "The total number of lines in the file.",
+"D": "The size of the file in kilobytes."
+},
+"correct_option": "B",
+"subtopic": "Methods of File Objects",
+"complexity": 2,
+"fallback_question_id": "Q15"
+},
+{
+"id": "Q17",
+"question": "In text mode, which file position reference is reliably supported by f.seek()?",
+"options": {
+"A": "Any integer offset.",
+"B": "Only seeks relative to the beginning of the file (0).",
+"C": "Beginning (0), Current (1), and End (2).",
+"D": "Only seeks relative to the end of the file."
+},
+"correct_option": "B",
+"subtopic": "Methods of File Objects",
+"complexity": 3,
+"fallback_question_id": "Q15"
+},
+{
+"id": "Q18",
+"question": "Which JSON function is used to convert a Python object into a JSON-formatted string?",
+"options": {
+"A": "json.load()",
+"B": "json.dump()",
+"C": "json.dumps()",
+"D": "json.parse()"
+},
+"correct_option": "C",
+"subtopic": "Saving structured data with json",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q19",
+"question": "What happens to a Python tuple when it is serialized to JSON using json.dumps() and then deserialized using json.loads()?",
+"options": {
+"A": "It remains a tuple.",
+"B": "It is converted to a list.",
+"C": "It is converted to a dictionary.",
+"D": "It causes a TypeError during serialization."
+},
+"correct_option": "B",
+"subtopic": "Saving structured data with json",
+"complexity": 2,
+"fallback_question_id": "Q18"
+},
+{
+"id": "Q20",
+"question": "Which function allows you to write a Python object directly into a file in JSON format?",
+"options": {
+"A": "json.write()",
+"B": "json.dumps()",
+"C": "json.dump()",
+"D": "json.to_file()"
+},
+"correct_option": "C",
+"subtopic": "Saving structured data with json",
+"complexity": 2,
+"fallback_question_id": "Q18"
+}
+]
+}

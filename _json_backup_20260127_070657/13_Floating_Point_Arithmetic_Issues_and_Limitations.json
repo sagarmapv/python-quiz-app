@@ -1,0 +1,215 @@
+{
+"topic": "Floating Point Arithmetic: Issues and Limitations",
+"questions": [
+{
+"id": "Q1",
+"question": "Which numbering system is used by computer hardware to represent floating-point numbers internally?",
+"options": {
+"A": "Decimal (Base-10)",
+"B": "Binary (Base-2)",
+"C": "Hexadecimal (Base-16)",
+"D": "Octal (Base-8)"
+},
+"correct_option": "B",
+"subtopic": "Representation Error",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+  "id": "Q1A",
+  "question": "Can all decimal fractions be represented exactly in binary?",
+  "options": {
+    "A": "Yes, all decimal fractions have exact binary representations.",
+    "B": "No, only fractions with denominators that are powers of two can be represented exactly.",
+    "C": "Yes, but only when using IEEE 754.",
+    "D": "No, binary cannot represent any fractions."
+  },
+  "correct_option": "B",
+  "subtopic": "Representation Error",
+  "complexity": 1,
+  "fallback_question_id": null
+},
+{
+"id": "Q2",
+"question": "What is the result of the expression 0.1 + 0.1 + 0.1 == 0.3 in a standard Python interpreter?",
+"options": {
+"A": "True",
+"B": "False",
+"C": "None",
+"D": "Indeterminate"
+},
+"correct_option": "B",
+"subtopic": "Representation Error",
+"complexity": 2,
+"fallback_question_id": "Q1A"
+},
+{
+"id": "Q3",
+"question": "What is the industry standard for floating-point math implemented by almost all modern processors?",
+"options": {
+"A": "ISO 8601",
+"B": "IEEE 754",
+"C": "ASCII",
+"D": "POSIX"
+},
+"correct_option": "B",
+"subtopic": "Representation Error",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q4",
+"question": "Most Python floats have a precision of how many bits?",
+"options": {
+"A": "32 bits",
+"B": "53 bits",
+"C": "64 bits",
+"D": "128 bits"
+},
+"correct_option": "B",
+"subtopic": "Representation Error",
+"complexity": 2,
+"fallback_question_id": "Q3"
+},
+{
+"id": "Q5",
+"question": "Which of the following best describes the binary representation of the decimal fraction 0.1?",
+"options": {
+"A": "A finite sequence of 4 bits.",
+"B": "An infinitely repeating fraction.",
+"C": "A terminating fraction after 53 bits.",
+"D": "An integer value multiplied by a power of 10."
+},
+"correct_option": "B",
+"subtopic": "Representation Error",
+"complexity": 3,
+"fallback_question_id": "Q1A"
+},
+{
+"id": "Q6",
+"question": "What does the term 'representation error' specifically refer to in floating-point arithmetic?",
+"options": {
+"A": "Typing a variable name incorrectly in the source code.",
+"B": "The fact that some decimal fractions cannot be represented exactly as binary fractions.",
+"C": "An error raised when a number exceeds the maximum allowed value.",
+"D": "The difference between an integer and a floating-point object."
+},
+"correct_option": "B",
+"subtopic": "Representation Error",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q7",
+"question": "If you execute format(0.1, '.17f'), what is the most likely output reflecting the internal representation error?",
+"options": {
+"A": "0.10000000000000000",
+"B": "0.10000000000000001",
+"C": "0.11111111111111111",
+"D": "0.09999999999999999"
+},
+"correct_option": "B",
+"subtopic": "Representation Error",
+"complexity": 2,
+"fallback_question_id": "Q6"
+},
+{
+"id": "Q8",
+"question": "Why does the Python expression 0.1 + 0.2 yield 0.30000000000000004 instead of 0.3?",
+"options": {
+"A": "Because 0.3 is a reserved keyword in binary.",
+"B": "Due to the alignment of hidden 'guard bits' in the CPU register.",
+"C": "Because both 0.1 and 0.2 are approximations that, when added, result in a different approximation than 0.3.",
+"D": "Because Python uses a base-8 rounding algorithm for display."
+},
+"correct_option": "C",
+"subtopic": "Representation Error",
+"complexity": 3,
+"fallback_question_id": "Q6"
+},
+{
+"id": "Q9",
+"question": "Which of the following decimal fractions can be represented exactly in binary?",
+"options": {
+"A": "0.1",
+"B": "0.3",
+"C": "0.5",
+"D": "0.7"
+},
+"correct_option": "C",
+"subtopic": "Representation Error",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q9A",
+"question": "Are floating-point values always stored exactly as written in source code?",
+"options": {
+  "A": "Yes, Python stores floating-point numbers exactly as written.",
+  "B": "No, many floating-point values are stored as approximations.",
+  "C": "Yes, but only for numbers with fewer than 10 digits.",
+  "D": "No, floats are stored as strings internally."
+},
+"correct_option": "B",
+"subtopic": "Representation Error",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q10",
+"question": "A fraction J/K can be represented exactly in binary if and only if K is what?",
+"options": {
+"A": "A prime number.",
+"B": "A power of two.",
+"C": "An even number.",
+"D": "A power of ten."
+},
+"correct_option": "B",
+"subtopic": "Representation Error",
+"complexity": 2,
+"fallback_question_id": "Q9"
+},
+{
+"id": "Q11",
+"question": "Given the limitations of binary representation, which statement about comparing floating-point numbers is considered a best practice?",
+"options": {
+"A": "Always use the == operator for high precision.",
+"B": "Compare the difference against a small threshold (epsilon).",
+"C": "Convert both numbers to strings before comparing.",
+"D": "Multiply both sides by 10 until they become integers."
+},
+"correct_option": "B",
+"subtopic": "Representation Error",
+"complexity": 3,
+"fallback_question_id": "Q9A"
+},
+{
+"id": "Q12",
+"question": "What happens when you round the number 2.675 to two decimal places using round(2.675, 2) in Python?",
+"options": {
+"A": "2.68",
+"B": "2.67",
+"C": "2.70",
+"D": "2.676"
+},
+"correct_option": "B",
+"subtopic": "Representation Error",
+"complexity": 2,
+"fallback_question_id": "Q12A"
+},
+{
+"id": "Q12A",
+"question": "Why can rounding a floating-point number sometimes produce an unexpected result?",
+"options": {
+    "A": "Because Python rounds numbers randomly.",
+    "B": "Because rounding happens before arithmetic operations.",
+    "C": "Because the number being rounded may already be an approximation in binary form.",
+    "D": "Because round() only works correctly for integers."
+  },
+"correct_option": "C",
+"subtopic": "Representation Error",
+"complexity": 1,
+"fallback_question_id": null
+}
+]
+}

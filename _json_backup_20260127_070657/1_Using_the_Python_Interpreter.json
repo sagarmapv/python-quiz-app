@@ -1,0 +1,257 @@
+{
+"topic": "Using the Python Interpreter",
+"questions": [
+{
+"id": "Q1",
+"question": "What is the standard command used to invoke the Python 3 interpreter on most Unix-based systems?",
+"options": {
+"A": "python",
+"B": "py",
+"C": "python3",
+"D": "python.exe"
+},
+"correct_option": "C",
+"subtopic": "Invoking the Interpreter",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q2",
+"question": "When invoking the interpreter with 'python3 < script.py', how does the interpreter behave regarding the interactive prompt?",
+"options": {
+"A": "It displays '>>>' for every line executed.",
+"B": "It does not display any prompts.",
+"C": "It displays prompts only if the script contains an error.",
+"D": "It displays '...' for multi-line blocks only."
+},
+"correct_option": "B",
+"subtopic": "Invoking the Interpreter",
+"complexity": 2,
+"fallback_question_id": "Q1"
+},
+{
+"id": "Q3",
+"question": "Which standard library module must be imported to access command-line arguments passed to a Python script?",
+"options": {
+"A": "os",
+"B": "env",
+"C": "sys",
+"D": "interpreter"
+},
+"correct_option": "C",
+"subtopic": "Argument Passing",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q4",
+"question": "If you run the command 'python3 -c \"print(1)\" arg1 arg2', what is the value of sys.argv[0]?",
+"options": {
+"A": "python3",
+"B": "-c",
+"C": "print(1)",
+"D": "arg1"
+},
+"correct_option": "B",
+"subtopic": "Argument Passing",
+"complexity": 2,
+"fallback_question_id": "Q3"
+},
+{
+"id": "Q5",
+"question": "When running a module using 'python3 -m module_name', what is assigned to sys.argv[0]?",
+"options": {
+"A": "-m",
+"B": "module_name",
+"C": "The full path of the module file",
+"D": "The empty string"
+},
+"correct_option": "C",
+"subtopic": "Argument Passing",
+"complexity": 3,
+"fallback_question_id": "Q3"
+},
+{
+"id": "Q6",
+"question": "What is the visual indicator used by the Python interpreter for the primary prompt in interactive mode?",
+"options": {
+"A": ">>>",
+"B": "...",
+"C": "$",
+"D": "In [1]:"
+},
+"correct_option": "A",
+"subtopic": "Interactive Mode",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+  "id": "Q6A",
+  "question": "In Python interactive mode, what tells the interpreter that a multi-line block is complete and ready to execute?",
+  "options": {
+    "A": "Typing the 'end' keyword",
+    "B": "Pressing Enter twice to give a blank line",
+    "C": "Using a semicolon",
+    "D": "Pressing Ctrl-D"
+  },
+  "correct_option": "B",
+  "subtopic": "Interactive Mode",
+  "complexity": 1,
+  "fallback_question_id": null
+},
+{
+"id": "Q7",
+"question": "In interactive mode, what does the special variable '_' (a single underscore) represent?",
+"options": {
+"A": "The result of the last executed command, even if it returned None.",
+"B": "The value of the last printed expression.",
+"C": "The most recent exception raised.",
+"D": "The index of the current input line."
+},
+"correct_option": "B",
+"subtopic": "Interactive Mode",
+"complexity": 2,
+"fallback_question_id": "Q6"
+},
+{
+"id": "Q8",
+"question": "When typing a multi-line construct (like an 'if' statement) in interactive mode, how do you signal the interpreter to execute the block?",
+"options": {
+"A": "By typing the 'end' keyword.",
+"B": "By pressing Ctrl-C.",
+"C": "By entering a completely blank line.",
+"D": "By typing a semi-colon."
+},
+"correct_option": "C",
+"subtopic": "Interactive Mode",
+"complexity": 2,
+"fallback_question_id": "Q6A"
+},
+{
+"id": "Q9",
+"question": "By default, what is the character encoding used for Python 3 source files?",
+"options": {
+"A": "ASCII",
+"B": "Latin-1",
+"C": "UTF-8",
+"D": "UTF-16"
+},
+"correct_option": "C",
+"subtopic": "Source Code Encoding",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q10",
+"question": "To use a custom encoding in a source file, where must the encoding declaration comment appear?",
+"options": {
+"A": "On the very last line of the file.",
+"B": "On the first or second line of the file.",
+"C": "Immediately before the first import statement.",
+"D": "Anywhere within the first 10 lines."
+},
+"correct_option": "B",
+"subtopic": "Source Code Encoding",
+"complexity": 2,
+"fallback_question_id": "Q9"
+},
+{
+  "id": "Q11",
+  "question": "If a Python source file starts with a UTF-8 BOM and also specifies '# -*- coding: utf-8 -*-', how does the interpreter treat the file?",
+  "options": {
+    "A": "It raises a SyntaxError due to duplicate encoding declarations.",
+    "B": "It ignores the BOM and only uses the encoding cookie.",
+    "C": "It accepts the file since the BOM and encoding declaration are compatible.",
+    "D": "It treats the BOM as a syntax character and fails."
+  },
+  "correct_option": "C",
+  "subtopic": "Source Code Encoding",
+  "complexity": 3,
+  "fallback_question_id": "Q9"
+},
+{
+"id": "Q12",
+"question": "On Unix-like systems, what character sequence at the start of a script allows it to be executed like a standalone program?",
+"options": {
+"A": "//!",
+"B": "#!",
+"C": "<?python",
+"D": "---"
+},
+"correct_option": "B",
+"subtopic": "The Interpreter and Its Environment",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q13",
+"question": "After adding a shebang line to a script on Unix, what further action is usually required to run the script using './script.py'?",
+"options": {
+"A": "Compiling it to a .pyc file.",
+"B": "Moving it to the /bin directory.",
+"C": "Giving the file executable permissions (e.g., via chmod).",
+"D": "Changing the file extension to .sh."
+},
+"correct_option": "C",
+"subtopic": "The Interpreter and Its Environment",
+"complexity": 2,
+"fallback_question_id": "Q12"
+},
+{
+"id": "Q14",
+"question": "Which keyboard shortcut generates an EOF (End-of-File) character to exit the Python interpreter on Windows?",
+"options": {
+"A": "Ctrl-D",
+"B": "Ctrl-C",
+"C": "Ctrl-Z then Enter",
+"D": "Alt-F4"
+},
+"correct_option": "C",
+"subtopic": "Invoking the Interpreter",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q15",
+"question": "What happens if the Python interpreter encounters an EOF while in interactive mode?",
+"options": {
+"A": "It restarts the session.",
+"B": "It exits with a zero exit status.",
+"C": "It raises an UnboundLocalError.",
+"D": "It waits for the next command."
+},
+"correct_option": "B",
+"subtopic": "Invoking the Interpreter",
+"complexity": 2,
+"fallback_question_id": "Q14"
+},
+{
+"id": "Q16",
+"question": "What type of object is sys.argv in Python?",
+"options": {
+"A": "A dictionary",
+"B": "A tuple",
+"C": "A list of strings",
+"D": "A generator"
+},
+"correct_option": "C",
+"subtopic": "Argument Passing",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q17",
+"question": "If you execute 'python3 script.py' without any additional arguments, what is the length of sys.argv?",
+"options": {
+"A": "0",
+"B": "1",
+"C": "2",
+"D": "It depends on the operating system."
+},
+"correct_option": "B",
+"subtopic": "Argument Passing",
+"complexity": 2,
+"fallback_question_id": "Q16"
+}
+]
+}

@@ -1,0 +1,355 @@
+{
+"topic": "More Control Flow Tools",
+"questions": [
+{
+"id": "Q1",
+"question": "Which keyword is used in Python to provide an 'else if' condition within an if statement?",
+"options": {
+"A": "elseif",
+"B": "elsif",
+"C": "elif",
+"D": "else if"
+},
+"correct_option": "C",
+"subtopic": "if Statements",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q2",
+"question": "In an if...elif...else chain, how many of the blocks can be executed?",
+"options": {
+"A": "Only the first one whose condition is true",
+"B": "All blocks whose conditions are true",
+"C": "Exactly one, even if no condition is true",
+"D": "None if no condition is true and there is no else"
+},
+"correct_option": "A",
+"subtopic": "if Statements",
+"complexity": 2,
+"fallback_question_id": "Q1"
+},
+{
+"id": "Q3",
+"question": "What does Python's 'for' statement iterate over?",
+"options": {
+"A": "An arithmetic progression of numbers only",
+"B": "The items of any sequence in the order they appear",
+"C": "A boolean condition until it becomes false",
+"D": "All variables currently in the local scope"
+},
+"correct_option": "B",
+"subtopic": "for Statements",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q4",
+"question": "If you need to modify a collection while iterating over it (e.g., deleting items), what is the recommended approach?",
+"options": {
+"A": "Iterate over the collection directly; Python handles the index shift",
+"B": "Iterate over a copy of the collection or create a new collection",
+"C": "Use a while loop instead of a for loop",
+"D": "Modify the collection inside the loop; it is safe for all types"
+},
+"correct_option": "B",
+"subtopic": "for Statements",
+"complexity": 2,
+"fallback_question_id": "Q3"
+},
+{
+"id": "Q5",
+"question": "What is the output of 'list(range(5, 10))'?",
+"options": {
+"A": "[5, 6, 7, 8, 9, 10]",
+"B": "[5, 6, 7, 8, 9]",
+"C": "[6, 7, 8, 9, 10]",
+"D": "[0, 5, 6, 7, 8, 9]"
+},
+"correct_option": "B",
+"subtopic": "The range() Function",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q6",
+"question": "What is the result of 'list(range(0, 10, 3))'?",
+"options": {
+"A": "[0, 3, 6, 9]",
+"B": "[3, 6, 9]",
+"C": "[0, 3, 6, 9, 12]",
+"D": "[1, 4, 7, 10]"
+},
+"correct_option": "A",
+"subtopic": "The range() Function",
+"complexity": 2,
+"fallback_question_id": "Q5"
+},
+{
+"id": "Q7",
+"question": "Which keyword is used to exit the innermost enclosing loop prematurely?",
+"options": {
+"A": "exit",
+"B": "stop",
+"C": "break",
+"D": "continue"
+},
+"correct_option": "C",
+"subtopic": "break and continue Statements, and else Clauses on Loops",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q8",
+"question": "In a for loop with an 'else' clause, when does the 'else' block execute?",
+"options": {
+"A": "When the loop condition is false from the start",
+"B": "When the loop finishes after iterating over the whole sequence",
+"C": "When the loop is terminated by a break statement",
+"D": "Only if an exception is raised inside the loop"
+},
+"correct_option": "B",
+"subtopic": "break and continue Statements, and else Clauses on Loops",
+"complexity": 2,
+"fallback_question_id": "Q8A"
+},
+{
+  "id": "Q8A",
+  "question": "Which statement prevents the 'else' clause of a loop from executing?",
+  "options": {
+    "A": "continue",
+    "B": "pass",
+    "C": "break",
+    "D": "return"
+  },
+  "correct_option": "C",
+  "subtopic": "break and continue Statements, and else Clauses on Loops",
+  "complexity": 1,
+  "fallback_question_id": null
+},
+{
+"id": "Q9",
+"question": "What is the primary purpose of the 'pass' statement?",
+"options": {
+"A": "To skip the current iteration of a loop",
+"B": "To act as a placeholder that does nothing",
+"C": "To return None from a function",
+"D": "To ignore a raised exception"
+},
+"correct_option": "B",
+"subtopic": "pass Statements",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q10",
+"question": "In a 'match' statement, which pattern serves as a wildcard that matches any value?",
+"options": {
+"A": "default",
+"B": "case *",
+"C": "case _",
+"D": "otherwise"
+},
+"correct_option": "C",
+"subtopic": "match Statements",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q11",
+"question": "How can multiple literal patterns be combined into a single pattern in a 'match' statement?",
+"options": {
+"A": "By separating them with commas",
+"B": "By using the '|' (or) symbol",
+"C": "By nesting them in a list",
+"D": "By using the 'or' keyword"
+},
+"correct_option": "B",
+"subtopic": "match Statements",
+"complexity": 2,
+"fallback_question_id": "Q10"
+},
+{
+"id": "Q12",
+"question": "Which keyword is used to begin a function definition?",
+"options": {
+"A": "func",
+"B": "define",
+"C": "def",
+"D": "function"
+},
+"correct_option": "C",
+"subtopic": "Defining Functions",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q13",
+"question": "If a function definition does not contain a 'return' statement, what does the function return when called?",
+"options": {
+"A": "0",
+"B": "None",
+"C": "False",
+"D": "Empty string"
+},
+"correct_option": "B",
+"subtopic": "Defining Functions",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q14",
+"question": "What is the consequence of defining a function like 'def f(a, L=[])' and modifying 'L' inside the function?",
+"options": {
+"A": "L is reset to an empty list every time the function is called",
+"B": "A new list is created only if 'L' is not provided in the call",
+"C": "The default list is shared across subsequent calls",
+"D": "Python raises a SyntaxError for mutable default arguments"
+},
+"correct_option": "C",
+"subtopic": "Default Argument Values",
+"complexity": 3,
+"fallback_question_id": "Q14A"
+},
+{
+  "id": "Q14A",
+  "question": "What happens when a default argument value is evaluated in a Python function definition?",
+  "options": {
+    "A": "It is evaluated every time the function is called",
+    "B": "It is evaluated only once at function definition time",
+    "C": "It is evaluated only when the argument is omitted",
+    "D": "It is evaluated lazily when first accessed"
+  },
+  "correct_option": "B",
+  "subtopic": "Default Argument Values",
+  "complexity": 1,
+  "fallback_question_id": null
+},
+{
+"id": "Q15",
+"question": "In a function call 'f(42, state='off')', what type of argument is 'state'?",
+"options": {
+"A": "Positional argument",
+"B": "Keyword argument",
+"C": "Default argument",
+"D": "Variadic argument"
+},
+"correct_option": "B",
+"subtopic": "Keyword Arguments",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q16",
+"question": "In the function definition 'def f(pos_only, /, standard, *, kw_only):', which argument must be passed as a keyword argument?",
+"options": {
+"A": "pos_only",
+"B": "standard",
+"C": "kw_only",
+"D": "None of them"
+},
+"correct_option": "C",
+"subtopic": "Special parameters",
+"complexity": 2,
+"fallback_question_id": "Q16A"
+},
+{
+  "id": "Q16A",
+  "question": "Which symbol separates positional-only parameters from others in a Python function definition?",
+  "options": {
+    "A": "*",
+    "B": "**",
+    "C": "/",
+    "D": "|"
+  },
+  "correct_option": "C",
+  "subtopic": "Special parameters",
+  "complexity": 1,
+  "fallback_question_id": null
+},
+{
+"id": "Q17",
+"question": "What symbol is used in a function definition to allow the function to accept an arbitrary number of positional arguments?",
+"options": {
+"A": "*",
+"B": "**",
+"C": "/",
+"D": "&"
+},
+"correct_option": "A",
+"subtopic": "Arbitrary Argument Lists",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q18",
+"question": "If you have a list 'args = [3, 6]', how can you pass its elements as separate arguments to 'range(*args)'?",
+"options": {
+"A": "range(args)",
+"B": "range(*args)",
+"C": "range(**args)",
+"D": "range(unpack(args))"
+},
+"correct_option": "B",
+"subtopic": "Unpacking Argument Lists",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q19",
+"question": "Which keyword is used to create small, anonymous functions in a single expression?",
+"options": {
+"A": "anonymous",
+"B": "lambda",
+"C": "inline",
+"D": "yield"
+},
+"correct_option": "B",
+"subtopic": "Lambda Expressions",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q20",
+"question": "By convention, what should be the purpose of the first line of a documentation string?",
+"options": {
+"A": "A detailed explanation of all parameters",
+"B": "A short, summary of the object's purpose starting with a capital letter",
+"C": "The name of the author and the date",
+"D": "A list of all exceptions raised"
+},
+"correct_option": "B",
+"subtopic": "Documentation Strings",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q21",
+"question": "Where are function annotations stored in a function object?",
+"options": {
+"A": "The **doc** attribute",
+"B": "The **dict** attribute",
+"C": "The **annotations** attribute",
+"D": "The **types** attribute"
+},
+"correct_option": "C",
+"subtopic": "Function Annotations",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q22",
+"question": "According to PEP 8, what is the recommended indentation for Python code?",
+"options": {
+"A": "1 tab",
+"B": "2 spaces",
+"C": "4 spaces",
+"D": "8 spaces"
+},
+"correct_option": "C",
+"subtopic": "Intermezzo: Coding Style",
+"complexity": 1,
+"fallback_question_id": null
+}
+]
+}

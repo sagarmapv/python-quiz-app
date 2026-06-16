@@ -1,0 +1,341 @@
+{
+"topic": "Brief Tour of the Standard Library — Part II",
+"questions": [
+{
+"id": "Q1",
+"question": "Which module is specifically designed to provide abbreviated versions of large or deeply nested container representations?",
+"options": {
+"A": "pprint",
+"B": "reprlib",
+"C": "textwrap",
+"D": "locale"
+},
+"correct_option": "B",
+"subtopic": "Output Formatting",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+  "id": "Q1A",
+  "question": "Which module provides utilities for wrapping and formatting plain text output?",
+  "options": {
+    "A": "reprlib",
+    "B": "textwrap",
+    "C": "pprint",
+    "D": "locale"
+  },
+  "correct_option": "B",
+  "subtopic": "Output Formatting",
+  "complexity": 1,
+  "fallback_question_id": null
+},
+{
+"id": "Q2",
+"question": "Which function in the textwrap module collapses a block of text into a single string with newline characters inserted to limit line length?",
+"options": {
+"A": "textwrap.wrap()",
+"B": "textwrap.dedent()",
+"C": "textwrap.fill()",
+"D": "textwrap.shorten()"
+},
+"correct_option": "C",
+"subtopic": "Output Formatting",
+"complexity": 2,
+"fallback_question_id": "Q1A"
+},
+{
+"id": "Q3",
+"question": "What is the result of using textwrap.dedent() on a string with common leading whitespace?",
+"options": {
+"A": "It removes all whitespace from the beginning of every line.",
+"B": "It removes the same amount of leading whitespace from every line.",
+"C": "It replaces tabs with four spaces.",
+"D": "It wraps the text to a maximum of 70 characters."
+},
+"correct_option": "B",
+"subtopic": "Output Formatting",
+"complexity": 3,
+"fallback_question_id": "Q1A"
+},
+{
+"id": "Q4",
+"question": "In string.Template, which character is used by default to denote a placeholder?",
+"options": {
+"A": "%",
+"B": "{",
+"C": "$",
+"D": "&"
+},
+"correct_option": "C",
+"subtopic": "Templating",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q5",
+"question": "When using string.Template, which method should be used to avoid a KeyError if the mapping is missing a placeholder value?",
+"options": {
+"A": "substitute()",
+"B": "replace()",
+"C": "safe_substitute()",
+"D": "format()"
+},
+"correct_option": "C",
+"subtopic": "Templating",
+"complexity": 2,
+"fallback_question_id": "Q4"
+},
+{
+"id": "Q6",
+"question": "Which module is used to convert between Python values and C structs represented as Python bytes?",
+"options": {
+"A": "binascii",
+"B": "struct",
+"C": "array",
+"D": "pickle"
+},
+"correct_option": "B",
+"subtopic": "Working with Binary Data Record Layouts",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q7",
+"question": "In the struct module, which format character represents an unsigned short (2 bytes)?",
+"options": {
+"A": "i",
+"B": "h",
+"C": "H",
+"D": "I"
+},
+"correct_option": "C",
+"subtopic": "Working with Binary Data Record Layouts",
+"complexity": 2,
+"fallback_question_id": "Q6"
+},
+{
+"id": "Q8",
+"question": "Which module provides a high-level interface for running multiple tasks concurrently within the same memory space?",
+"options": {
+"A": "multiprocessing",
+"B": "threading",
+"C": "subprocess",
+"D": "asyncio"
+},
+"correct_option": "B",
+"subtopic": "Multi-threading",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q9",
+"question": "What is the primary function used to wait for a thread to complete its execution before proceeding in the main thread?",
+"options": {
+"A": "Thread.wait()",
+"B": "Thread.stop()",
+"C": "Thread.join()",
+"D": "Thread.start()"
+},
+"correct_option": "C",
+"subtopic": "Multi-threading",
+"complexity": 2,
+"fallback_question_id": "Q8"
+},
+{
+"id": "Q10",
+"question": "Which logging level is higher (more severe) than WARNING but lower than CRITICAL?",
+"options": {
+"A": "DEBUG",
+"B": "INFO",
+"C": "ERROR",
+"D": "FATAL"
+},
+"correct_option": "C",
+"subtopic": "Logging",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+  "id": "Q10A",
+  "question": "Which standard library module provides a flexible event logging system for applications?",
+  "options": {
+    "A": "warnings",
+    "B": "traceback",
+    "C": "logging",
+    "D": "sys"
+  },
+  "correct_option": "C",
+  "subtopic": "Logging",
+  "complexity": 1,
+  "fallback_question_id": null
+},
+{
+"id": "Q11",
+"question": "By default, where does the logging module send its output messages?",
+"options": {
+"A": "standard output (stdout)",
+"B": "standard error (stderr)",
+"C": "A file named 'python.log'",
+"D": "The system syslog"
+},
+"correct_option": "B",
+"subtopic": "Logging",
+"complexity": 2,
+"fallback_question_id": "Q10A"
+},
+{
+"id": "Q12",
+"question": "Which module allows the programmer to create references to objects that do not prevent the objects from being garbage collected?",
+"options": {
+"A": "gc",
+"B": "weakref",
+"C": "memref",
+"D": "ref"
+},
+"correct_option": "B",
+"subtopic": "Weak References",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q13",
+"question": "Which weakref object automatically removes entries when the values it points to are garbage collected?",
+"options": {
+"A": "weakref.Proxy",
+"B": "weakref.WeakValueDictionary",
+"C": "weakref.WeakKeyDictionary",
+"D": "weakref.ref"
+},
+"correct_option": "B",
+"subtopic": "Weak References",
+"complexity": 2,
+"fallback_question_id": "Q12"
+},
+{
+"id": "Q14",
+"question": "Which object in the collections module is optimized for fast appends and pops from both the beginning and the end?",
+"options": {
+"A": "array",
+"B": "deque",
+"C": "OrderedDict",
+"D": "Counter"
+},
+"correct_option": "B",
+"subtopic": "Tools for Working with Lists",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+  "id": "Q14A",
+  "question": "Which standard library module implements a heap-based priority queue?",
+  "options": {
+    "A": "bisect",
+    "B": "deque",
+    "C": "heapq",
+    "D": "queue"
+  },
+  "correct_option": "C",
+  "subtopic": "Tools for Working with Lists",
+  "complexity": 1,
+  "fallback_question_id": null
+},
+{
+  "id": "Q14B",
+  "question": "Which object from the array module stores elements using fixed-size machine representations?",
+  "options": {
+    "A": "list",
+    "B": "tuple",
+    "C": "array.array",
+    "D": "deque"
+  },
+  "correct_option": "C",
+  "subtopic": "Tools for Working with Lists",
+  "complexity": 1,
+  "fallback_question_id": null
+},
+{
+"id": "Q15",
+"question": "Which module provides functions for maintaining a sorted list without having to sort the list after every insertion?",
+"options": {
+"A": "heapq",
+"B": "bisect",
+"C": "collections",
+"D": "array"
+},
+"correct_option": "B",
+"subtopic": "Tools for Working with Lists",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q16",
+"question": "When using the heapq module, which value is always stored at the index 0 of the list (heap)?",
+"options": {
+"A": "The largest item",
+"B": "The smallest item",
+"C": "The most recently added item",
+"D": "The median item"
+},
+"correct_option": "B",
+"subtopic": "Tools for Working with Lists",
+"complexity": 2,
+"fallback_question_id": "Q14A"
+},
+{
+"id": "Q17",
+"question": "What is the primary reason to use the array.array object instead of a standard list for storing large amounts of numerical data?",
+"options": {
+"A": "It is faster for general searching.",
+"B": "It is more compact in memory because it uses fixed-size machine representations.",
+"C": "It can store mixed data types (strings and ints).",
+"D": "It supports multi-dimensional matrix operations."
+},
+"correct_option": "B",
+"subtopic": "Tools for Working with Lists",
+"complexity": 2,
+"fallback_question_id": "Q14B"
+},
+{
+"id": "Q18",
+"question": "Which module provides support for fast, correctly rounded decimal floating-point arithmetic?",
+"options": {
+"A": "math",
+"B": "fractions",
+"C": "decimal",
+"D": "numbers"
+},
+"correct_option": "C",
+"subtopic": "Decimal Floating-Point Arithmetic",
+"complexity": 1,
+"fallback_question_id": null
+},
+{
+"id": "Q19",
+"question": "Why is Decimal(0.1) often considered a mistake when high precision is required?",
+"options": {
+"A": "It causes a TypeError.",
+"B": "It is slower than Decimal('0.1').",
+"C": "It inherits the binary floating-point approximation of 0.1 before being converted.",
+"D": "It can only be used in the 'accounting' context."
+},
+"correct_option": "C",
+"subtopic": "Decimal Floating-Point Arithmetic",
+"complexity": 2,
+"fallback_question_id": "Q18"
+},
+{
+"id": "Q20",
+"question": "In the decimal module, what is the default precision (significant digits) for calculations?",
+"options": {
+"A": "15",
+"B": "28",
+"C": "53",
+"D": "User-defined at compile time only"
+},
+"correct_option": "B",
+"subtopic": "Decimal Floating-Point Arithmetic",
+"complexity": 3,
+"fallback_question_id": "Q18"
+}
+]
+}
